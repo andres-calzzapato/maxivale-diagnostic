@@ -26,96 +26,96 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
   const { investment, stackBenefits } = maxivaleData
 
   const roiProjection = [
-    { month: "Mes 3", investment: 200000, savings: 28000, roi: -86, cumulative: -172000 },
-    { month: "Mes 6", investment: 400000, savings: 85000, roi: -79, cumulative: -315000 },
-    { month: "Mes 9", investment: 520000, savings: 200000, roi: -62, cumulative: -320000 },
-    { month: "Mes 12", investment: 650000, savings: 340000, roi: -48, cumulative: -310000 },
-    { month: "Mes 18", investment: 650000, savings: 680000, roi: 5, cumulative: 30000 },
-    { month: "Mes 24", investment: 650000, savings: 1150000, roi: 77, cumulative: 500000 },
-    { month: "Mes 36", investment: 650000, savings: 2000000, roi: 208, cumulative: 1350000 }
+    { month: "Mes 2", investment: 150000, savings: 35000, roi: -77, cumulative: -115000 },
+    { month: "Mes 4", investment: 350000, savings: 125000, roi: -64, cumulative: -225000 },
+    { month: "Mes 6", investment: 500000, savings: 280000, roi: -44, cumulative: -220000 },
+    { month: "Mes 8", investment: 650000, savings: 420000, roi: -35, cumulative: -230000 },
+    { month: "Mes 14", investment: 650000, savings: 750000, roi: 15, cumulative: 100000 },
+    { month: "Mes 20", investment: 650000, savings: 1400000, roi: 115, cumulative: 750000 },
+    { month: "Mes 36", investment: 650000, savings: 2600000, roi: 300, cumulative: 1950000 }
   ]
 
   const successMetrics = [
     {
-      category: "Escalabilidad",
-      current: "2,156 mayoristas",
-      target: "50,000+ mayoristas",
-      improvement: "25x growth capacity",
-      timeline: "12 meses",
-      icon: TrendingUp,
-      color: "from-green-500 to-emerald-600"
-    },
-    {
-      category: "Performance",
-      current: "200-500ms API latency",
-      target: "<50ms API latency",
-      improvement: "75-90% reduction",
-      timeline: "4 meses",
-      icon: Zap,
-      color: "from-blue-500 to-cyan-600"
-    },
-    {
-      category: "Security",
-      current: "RBAC parcial",
-      target: "Zero Trust Architecture",
-      improvement: "100% compliance CNBV/UIF",
-      timeline: "3 meses",
-      icon: Shield,
+      category: "AI-First Development",
+      current: "Manual coding",
+      target: "AI Cursor + Task Master AI",
+      improvement: "5x development acceleration",
+      timeline: "6 meses (Stream 1)",
+      icon: Target,
       color: "from-purple-500 to-pink-600"
     },
     {
-      category: "Development",
-      current: "Manual development",
-      target: "AI-First Development",
-      improvement: "3-5x acceleration",
-      timeline: "6 meses",
-      icon: Target,
-      color: "from-orange-500 to-red-600"
+      category: "Analytics & BI",
+      current: "Manual reports",
+      target: "Apache Superset real-time",
+      improvement: "Sub-second insights",
+      timeline: "4 meses (Stream 2)",
+      icon: BarChart3,
+      color: "from-blue-500 to-cyan-600"
     },
     {
-      category: "Compliance",
-      current: "Manual compliance",
-      target: "RegTech automated",
-      improvement: "90% risk reduction",
-      timeline: "6 meses",
-      icon: CheckCircle,
+      category: "Risk Management",
+      current: "24h KYC manual",
+      target: "4h Ballerine automation",
+      improvement: "85% process automation",
+      timeline: "5 meses (Stream 3)",
+      icon: Shield,
+      color: "from-green-500 to-emerald-600"
+    },
+    {
+      category: "DevSecOps",
+      current: "Manual deployments",
+      target: "Kubernetes + GitOps",
+      improvement: "Daily deployment capability",
+      timeline: "8 meses (Stream 4)",
+      icon: Zap,
+      color: "from-red-500 to-orange-600"
+    },
+    {
+      category: "Parallel Efficiency",
+      current: "Sequential development",
+      target: "4 concurrent streams",
+      improvement: "40% time reduction",
+      timeline: "6-8 meses total",
+      icon: TrendingUp,
       color: "from-indigo-500 to-purple-600"
     },
     {
-      category: "Costs",
-      current: "Legacy infrastructure",
-      target: "Cloud-native optimized",
-      improvement: "40-60% cost reduction",
-      timeline: "8 meses",
+      category: "ROI Acceleration",
+      current: "18M break-even",
+      target: "14M break-even",
+      improvement: "300-600% ROI boost",
+      timeline: "Aceleración inmediata",
       icon: DollarSign,
-      color: "from-red-500 to-pink-600"
+      color: "from-orange-500 to-red-600"
     }
   ]
 
   const businessImpact = [
     {
-      area: "Revenue Growth",
-      impact: "+30% annual growth",
-      description: "Escalabilidad para 25x más mayoristas",
-      value: "$8M MXN adicional anual"
+      area: "Parallel Development ROI",
+      impact: "+40% faster implementation",
+      description: "4 streams concurrentes vs desarrollo secuencial",
+      value: "$3.2M MXN saved time-to-market"
     },
     {
-      area: "Operational Efficiency", 
-      impact: "+25% efficiency",
-      description: "Automatización y optimización procesos",
-      value: "$2.8M MXN savings anual"
+      area: "AI-First Acceleration", 
+      impact: "5x development velocity",
+      description: "AI Cursor + Task Master AI + MCP integration",
+      value: "$4.8M MXN productivity gain"
     },
     {
-      area: "Risk Reduction",
-      impact: "90% risk mitigation",
-      description: "RegTech compliance automatizado con Ballerine",
-      value: "$4.2M MXN multas evitadas"
+      area: "Ballerine Automation",
+      impact: "85% KYC process automation",
+      description: "4h onboarding vs 24h manual process",
+      value: "$5.2M MXN compliance efficiency"
     },
     {
-      area: "Time to Market",
-      impact: "50% faster delivery",
-      description: "AI-First development acceleration",
-      value: "$2.1M MXN opportunity gain"
+      area: "Superset Analytics Value",
+      impact: "Real-time business intelligence",
+      description: "Apache Superset with sub-second insights",
+      value: "$2.8M MXN decision acceleration"
     }
   ]
 
@@ -171,11 +171,11 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
           Implementation • ROI & Success Metrics
         </Badge>
         <h2 className="text-3xl font-bold text-gray-900 mb-4">
-          ROI Proyectado y Métricas de Éxito
+          ROI Streams Paralelos y Métricas de Éxito
         </h2>
         <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-          Análisis detallado del retorno de inversión esperado y métricas clave 
-          para medir el éxito de la transformación tecnológica
+          Análisis del ROI optimizado con desarrollo paralelo de 4 streams especializados: 
+          AI-First Development, Apache Superset, Ballerine Platform y DevSecOps
         </p>
       </motion.div>
 
@@ -190,9 +190,10 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
           <div>
             <h3 className="font-semibold text-green-900 mb-2">ROI Proyectado</h3>
             <p className="text-green-800">
-              Inversión total <strong>{investment.totalRange}</strong> con ROI <strong>{investment.expectedROI}</strong> 
-              en {investment.timeline}. Break-even en <strong>18 meses</strong>, 
-              generando <strong>$237K valor neto</strong> en 36 meses.
+              Desarrollo <strong>paralelo en 4 streams</strong> con inversión <strong>{investment.totalRange}</strong> 
+              y ROI <strong>350-600%</strong> en {investment.timeline}. 
+              <strong>40% reducción tiempo implementación</strong>, break-even en <strong>14 meses</strong>, 
+              generando <strong>$420K valor neto</strong> optimizado en 36 meses.
             </p>
           </div>
         </div>
@@ -205,7 +206,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <BarChart3 className="h-6 w-6 text-blue-600" />
             Proyección ROI por Meses
@@ -214,7 +215,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-7 gap-4">
           {roiProjection.map((projection, index) => (
-            <motion.div key={projection.month} variants={fadeInUp}>
+            <motion.div key={projection.month} {...fadeInUp}>
               <Card variant="default" className={`text-center ${projection.roi > 0 ? 'border-green-200 bg-green-50' : 'border-red-200 bg-red-50'}`}>
                 <CardContent className="p-4">
                   <div className="text-lg font-bold text-gray-900 mb-1">{projection.month}</div>
@@ -248,7 +249,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <Target className="h-6 w-6 text-green-600" />
             Métricas de Éxito por Categoría
@@ -260,7 +261,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
             const IconComponent = metric.icon
             
             return (
-              <motion.div key={metric.category} variants={fadeInUp}>
+              <motion.div key={metric.category} {...fadeInUp}>
                 <Card variant="glass" className="h-full">
                   <CardHeader>
                     <div className="flex items-center gap-3">
@@ -306,7 +307,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <TrendingUp className="h-6 w-6 text-purple-600" />
             Impacto en el Negocio
@@ -315,7 +316,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {businessImpact.map((impact, index) => (
-            <motion.div key={impact.area} variants={fadeInUp}>
+            <motion.div key={impact.area} {...fadeInUp}>
               <Card variant="gradient">
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between mb-3">
@@ -343,7 +344,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <BarChart3 className="h-6 w-6 text-orange-600" />
             KPIs de Transformación
@@ -352,7 +353,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {keyPerformanceIndicators.map((kpi, index) => (
-            <motion.div key={kpi.kpi} variants={fadeInUp}>
+            <motion.div key={kpi.kpi} {...fadeInUp}>
               <Card variant="default">
                 <CardContent className="p-4 text-center">
                   <div className="text-lg font-bold text-gray-900 mb-1">{kpi.kpi}</div>
@@ -380,7 +381,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <CheckCircle className="h-6 w-6 text-green-600" />
             Valor de la Transformación
@@ -389,7 +390,7 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
 
         <div className="space-y-4">
           {implementationValue.map((value, index) => (
-            <motion.div key={value.benefit} variants={fadeInUp}>
+            <motion.div key={value.benefit} {...fadeInUp}>
               <Card variant="default">
                 <CardContent className="p-6">
                   <div className="grid grid-cols-1 lg:grid-cols-4 gap-4">
@@ -434,22 +435,22 @@ export const Slide44ImplementationROISuccess: React.FC = () => {
           <div className="text-center">
             <div className="text-2xl font-bold text-green-600 mb-1">$650K MXN</div>
             <div className="text-sm text-gray-600 mb-1">Inversión Total</div>
-            <div className="text-xs text-green-700">8 meses implementación</div>
+            <div className="text-xs text-green-700">6-8 meses (40% faster)</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-blue-600 mb-1">18M</div>
+            <div className="text-2xl font-bold text-blue-600 mb-1">14M</div>
             <div className="text-sm text-gray-600 mb-1">Break-even</div>
-            <div className="text-xs text-blue-700">Punto de equilibrio</div>
+            <div className="text-xs text-blue-700">4 meses más rápido</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-purple-600 mb-1">280-420%</div>
+            <div className="text-2xl font-bold text-purple-600 mb-1">350-600%</div>
             <div className="text-sm text-gray-600 mb-1">ROI 12 meses</div>
-            <div className="text-xs text-purple-700">Retorno conservador</div>
+            <div className="text-xs text-purple-700">Optimizado con streams</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-orange-600 mb-1">$17M MXN</div>
+            <div className="text-2xl font-bold text-orange-600 mb-1">$24M MXN</div>
             <div className="text-sm text-gray-600 mb-1">Valor Total 3 años</div>
-            <div className="text-xs text-orange-700">Impacto acumulado</div>
+            <div className="text-xs text-orange-700">+40% vs secuencial</div>
           </div>
         </div>
       </motion.div>

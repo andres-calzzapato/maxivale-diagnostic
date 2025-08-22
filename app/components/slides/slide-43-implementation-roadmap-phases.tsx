@@ -3,9 +3,8 @@
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Progress } from '@/components/ui/progress'
-import { maxivaleData } from '@/lib/data/maxivale-data'
 import { motion } from 'framer-motion'
-import { ArrowRight, Bot, Calendar, CheckCircle, Clock, Database, Shield, Target, TrendingUp, Zap } from 'lucide-react'
+import { ArrowRight, BarChart3, Bot, Calendar, CheckCircle, Clock, Database, Shield, Target, TrendingUp, Zap } from 'lucide-react'
 import React from 'react'
 
 const fadeInUp = {
@@ -23,119 +22,166 @@ const staggerContainer = {
 }
 
 export const Slide43ImplementationRoadmapPhases: React.FC = () => {
-  const { implementationPhases } = maxivaleData
-
-  const enhancedPhases = [
+  // 4 Streams Paralelos Detallados
+  const parallelStreamPhases = [
     {
-      ...implementationPhases[0],
+      stream: "AI-First Development",
+      icon: Bot,
+      color: "from-purple-500 to-pink-600",
+      priority: "Crítico",
+      duration: "6 meses",
+      lead: "Equipo AI/ML + External Consultants",
+      keyMilestones: [
+        "AI Cursor configurado con custom models para MaxiVale",
+        "Task Master AI integrado con project workflows",
+        "MCP (Model Context Protocol) implementado",
+        "Plane project management con AI insights",
+        "Development velocity 5x improvement comprobado"
+      ],
+      successCriteria: [
+        "90%+ code generation accuracy",
+        "3-5x faster development cycles",
+        "100% team adoption AI tools",
+        "Zero AI-related security vulnerabilities"
+      ],
+      technologies: ["AI Cursor", "Task Master AI", "MCP", "Plane", "GitHub Copilot", "Anthropic Claude"],
+      deliverables: [
+        "AI development environment setup",
+        "Custom AI models trained",
+        "Developer workflow automation",
+        "Code quality AI gates",
+        "AI-assisted debugging tools"
+      ]
+    },
+    {
+      stream: "Analytics & BI Platform",
+      icon: BarChart3,
+      color: "from-blue-500 to-cyan-600",
+      priority: "Alto",
+      duration: "4 meses",
+      lead: "Data Team + Business Intelligence",
+      keyMilestones: [
+        "Apache Superset deployment en Kubernetes",
+        "PostgreSQL data warehouse optimizado",
+        "Redis caching layer para real-time analytics",
+        "Executive dashboards completamente funcionales",
+        "Self-service analytics para todas las áreas"
+      ],
+      successCriteria: [
+        "Sub-second query performance",
+        "24/7 real-time data availability",
+        "100% dashboard automation",
+        "Self-service adoption >80%"
+      ],
+      technologies: ["Apache Superset", "PostgreSQL", "Redis", "Nginx", "Apache Kafka", "dbt"],
+      deliverables: [
+        "Data warehouse architecture",
+        "Real-time ETL pipelines",
+        "Executive dashboard suite",
+        "Self-service analytics platform",
+        "Mobile BI applications"
+      ]
+    },
+    {
+      stream: "Risk Management Platform",
       icon: Shield,
+      color: "from-green-500 to-emerald-600",
+      priority: "Alto",
+      duration: "5 meses",
+      lead: "Compliance Team + Risk Management",
+      keyMilestones: [
+        "Ballerine Platform core deployment",
+        "Workflow Engine para KYC automation",
+        "Metamap integration con Ballerine workflows",
+        "Compliance reporting automation 95%+",
+        "4h average onboarding tiempo alcanzado"
+      ],
+      successCriteria: [
+        "85% KYC automation rate",
+        "4h average customer onboarding",
+        "95%+ compliance score CNBV/UIF",
+        "90% reduction manual review time"
+      ],
+      technologies: ["Ballerine", "Workflow Engine", "Metamap", "PostgreSQL", "Redis", "Kafka"],
+      deliverables: [
+        "KYC workflow automation",
+        "Risk scoring algorithms", 
+        "Compliance dashboard suite",
+        "Automated reporting system",
+        "Regulatory integration APIs"
+      ]
+    },
+    {
+      stream: "DevSecOps Infrastructure",
+      icon: Zap,
       color: "from-red-500 to-orange-600",
       priority: "Crítico",
+      duration: "8 meses",
+      lead: "DevOps Team + Security",
       keyMilestones: [
-        "Kubernetes 1.33 operational en GKE",
-        "MariaDB + DragonflyDB migration completa",
-        "Ory Stack security completamente implementado",
-        "Prometheus + Grafana monitoring activo",
-        "AI Cursor + Task Master AI configurados"
+        "Kubernetes 1.33 production ready en GKE",
+        "Ory Stack (Kratos, Hydra, Keto) completamente implementado",
+        "ArgoCD GitOps workflows operativos",
+        "SonarQube quality gates automatizados",
+        "Zero Trust security architecture activa"
       ],
       successCriteria: [
-        "99.9% uptime infrastructure",
-        "Zero security vulnerabilities críticas",
-        "Todas las APIs <200ms response time",
-        "Monitoring 24/7 operativo"
-      ]
-    },
-    {
-      ...implementationPhases[1],
-      icon: Zap,
-      color: "from-blue-500 to-purple-600",
-      priority: "Alto",
-      keyMilestones: [
-        "Next.js 15 + React 19 + Turborepo deployado",
-        "GraphQL APIs con Cosmo GraphQL operativo",
-        "Apache Superset dashboards completos",
-        "Testing automatizado >90% coverage",
-        "APIs bancarias integradas y funcionando"
+        "99.9% infrastructure uptime",
+        "Zero critical security vulnerabilities",
+        "Daily deployment capability",
+        "100% Infrastructure as Code"
       ],
-      successCriteria: [
-        "70% reducción errores operativos",
-        "25% incremento eficiencia operativa",
-        "Dashboards ejecutivos tiempo real",
-        "100% automated testing pipeline"
-      ]
-    },
-    {
-      ...implementationPhases[2],
-      icon: Bot,
-      color: "from-green-500 to-blue-600",
-      priority: "Estratégico",
-      keyMilestones: [
-        "Bun + TypeScript + MLflow + scikit-learn deployado",
-        "Apache Superset con analytics predictivos",
-        "DragonflyDB optimization completa",
-        "Cobranza inteligente con IA operativa",
-        "Customer 360 AI completamente funcional"
-      ],
-      successCriteria: [
-        ">95% AI model accuracy scoring crediticio",
-        "Tiempo real KPIs (62 indicadores)",
-        "25x mejora performance vs Redis",
-        "Onboarding digital <4h"
-      ]
-    },
-    {
-      ...implementationPhases[3],
-      icon: Target,
-      color: "from-purple-500 to-pink-600",
-      priority: "Expansión",
-      keyMilestones: [
-        "Auto-scaling optimizado y funcionando",
-        "Costos cloud optimizados 40-60%",
-        "Disaster recovery completamente probado",
-        "Preparación expansión LATAM lista",
-        "Compliance regional multi-país"
-      ],
-      successCriteria: [
-        "Escalabilidad 50,000+ mayoristas",
-        "40-60% reducción costos infraestructura",
-        "RTO <15min, RPO <5min",
-        "Regulatory readiness 3+ países"
+      technologies: ["Kubernetes", "Ory Stack", "ArgoCD", "SonarQube", "Prometheus", "Grafana"],
+      deliverables: [
+        "Production Kubernetes cluster",
+        "Zero Trust security implementation",
+        "CI/CD pipeline automation",
+        "Monitoring and alerting system",
+        "Infrastructure as Code templates"
       ]
     }
   ]
 
-  const criticalPath = [
+  const streamDependencies = [
     {
-      milestone: "Security Foundation",
-      phase: "Fase 1",
-      timeline: "Semana 1-4",
+      milestone: "DevSecOps Foundation",
+      stream: "DevSecOps",
+      timeline: "Semana 1-8",
       dependencies: [],
-      description: "Implementación Ory Stack + Cerbos + Zero Trust",
-      risk: "Alto - Bloquea todo desarrollo posterior"
+      description: "Kubernetes + Ory Stack deployment - base critical para todos los streams",
+      risk: "Crítico - Bloquea todos los otros streams",
+      blockedBy: [],
+      blocks: ["AI-First Development", "Analytics & BI", "Risk Management"]
     },
     {
-      milestone: "Infrastructure Modernization", 
-      phase: "Fase 1",
-      timeline: "Semana 2-6",
-      dependencies: ["Security Foundation"],
-      description: "Kubernetes + MariaDB + DragonflyDB",
-      risk: "Alto - Base para todas las aplicaciones"
+      milestone: "AI Development Environment", 
+      stream: "AI-First Development",
+      timeline: "Semana 4-12",
+      dependencies: ["DevSecOps Foundation"],
+      description: "AI Cursor + Task Master AI + MCP setup sobre Kubernetes",
+      risk: "Alto - Acelera todos los otros desarrollos",
+      blockedBy: ["DevSecOps"],
+      blocks: []
     },
     {
-      milestone: "API Modernization",
-      phase: "Fase 2", 
-      timeline: "Semana 8-12",
-      dependencies: ["Infrastructure Modernization"],
-      description: "GraphQL Federation + Cosmo GraphQL",
-      risk: "Medio - Puede usar APIs legacy en paralelo"
+      milestone: "Superset Analytics Platform",
+      stream: "Analytics & BI",
+      timeline: "Semana 6-14",
+      dependencies: ["DevSecOps Foundation"],
+      description: "Apache Superset + PostgreSQL + Redis deployment",
+      risk: "Medio - Independiente pero necesita infrastructure base",
+      blockedBy: ["DevSecOps"],
+      blocks: []
     },
     {
-      milestone: "AI Integration",
-      phase: "Fase 3",
-      timeline: "Semana 18-24",
-      dependencies: ["API Modernization"],
-      description: "MLflow + Apache Airflow + Bun + TypeScript ML endpoints",
-      risk: "Medio - Funcionalidad nueva, no crítica para operación"
+      milestone: "Ballerine Risk Platform",
+      stream: "Risk Management",
+      timeline: "Semana 8-18",
+      dependencies: ["DevSecOps Foundation", "AI Development Environment"],
+      description: "Ballerine + Workflow Engine con AI integration",
+      risk: "Alto - Depende de AI tools para workflow optimization",
+      blockedBy: ["DevSecOps", "AI-First Development"],
+      blocks: []
     }
   ]
 
@@ -192,11 +238,11 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
           Implementation Roadmap • Detailed Phases
         </Badge>
         <h2 className="text-3xl font-bold text-gray-900 mb-4">
-          Roadmap Detallado de Implementación
+          Desarrollo Paralelo: 4 Streams Especializados
         </h2>
         <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-          Plan ejecutivo de transformación tecnológica en 4 fases con milestones críticos,
-          criterios de éxito y mitigación de riesgos
+          Implementación concurrente con equipos especializados para AI-First Development, 
+          Apache Superset, Ballerine Platform y DevSecOps, maximizando eficiencia y minimizando dependencias críticas
         </p>
       </motion.div>
 
@@ -209,29 +255,29 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         <div className="flex items-start gap-4">
           <Clock className="h-6 w-6 text-blue-600 mt-1" />
           <div>
-            <h3 className="font-semibold text-blue-900 mb-2">Timeline Ejecutivo</h3>
+            <h3 className="font-semibold text-blue-900 mb-2">Timeline Paralelo Ejecutivo</h3>
             <p className="text-blue-800">
-              <strong>8 meses</strong> de transformación completa • <strong>35+ deliverables</strong> clave • 
-              <strong>$400-650K MXN</strong> inversión total • <strong>280-420% ROI</strong> esperado en 12 meses
+              <strong>4 streams concurrentes</strong> • <strong>6-8 meses</strong> total • <strong>45+ deliverables especializados</strong> • 
+              <strong>40% reducción tiempo</strong> vs desarrollo secuencial • <strong>300-500% ROI</strong> esperado
             </p>
           </div>
         </div>
       </motion.div>
 
-      {/* Enhanced Implementation Phases */}
+      {/* Parallel Streams Implementation */}
       <motion.div
         variants={staggerContainer}
         initial="initial"
         animate="animate"
         className="space-y-8"
       >
-        {enhancedPhases.map((phase, index) => {
-          const IconComponent = phase.icon
+        {parallelStreamPhases.map((stream, index) => {
+          const IconComponent = stream.icon
           
           return (
-            <motion.div key={phase.phase} variants={fadeInUp}>
+            <motion.div key={stream.stream} {...fadeInUp}>
               <Card variant="glass" className="overflow-hidden">
-                <CardHeader className={`bg-gradient-to-r ${phase.color} text-white`}>
+                <CardHeader className={`bg-gradient-to-r ${stream.color} text-white`}>
                   <div className="flex items-center gap-4">
                     <div className="p-3 rounded-xl bg-white/20">
                       <IconComponent className="h-8 w-8" />
@@ -239,13 +285,14 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
                     <div className="flex-1">
                       <div className="flex items-center gap-3 mb-2">
                         <Badge variant="outline" size="sm" className="bg-white/20 border-white/30 text-white">
-                          {phase.duration}
+                          {stream.duration}
                         </Badge>
                         <Badge variant="outline" size="sm" className="bg-white/20 border-white/30 text-white">
-                          {phase.priority}
+                          {stream.priority}
                         </Badge>
                       </div>
-                      <CardTitle className="text-2xl font-bold">{phase.phase}</CardTitle>
+                      <CardTitle className="text-2xl font-bold">{stream.stream}</CardTitle>
+                      <p className="text-white/90 text-sm mt-1">Lead: {stream.lead}</p>
                     </div>
                   </div>
                 </CardHeader>
@@ -259,7 +306,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
                         Milestones Críticos
                       </h4>
                       <div className="space-y-2">
-                        {phase.keyMilestones.map((milestone, milestoneIndex) => (
+                        {stream.keyMilestones.map((milestone, milestoneIndex) => (
                           <div
                             key={milestoneIndex}
                             className="flex items-start gap-3 p-3 rounded-lg bg-blue-50 border border-blue-200"
@@ -278,7 +325,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
                         Criterios de Éxito
                       </h4>
                       <div className="space-y-2">
-                        {phase.successCriteria.map((criteria, criteriaIndex) => (
+                        {stream.successCriteria.map((criteria, criteriaIndex) => (
                           <div
                             key={criteriaIndex}
                             className="flex items-start gap-3 p-3 rounded-lg bg-green-50 border border-green-200"
@@ -291,11 +338,23 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Original Deliverables */}
+                  {/* Technologies Stack */}
                   <div className="mt-6">
-                    <h4 className="font-semibold text-gray-900 mb-3">Deliverables Detallados</h4>
+                    <h4 className="font-semibold text-gray-900 mb-3">Stack Tecnológico</h4>
+                    <div className="flex flex-wrap gap-2">
+                      {stream.technologies.map((tech, techIndex) => (
+                        <Badge key={techIndex} variant="outline" className="text-xs">
+                          {tech}
+                        </Badge>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Deliverables */}
+                  <div className="mt-6">
+                    <h4 className="font-semibold text-gray-900 mb-3">Deliverables Clave</h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-                      {phase.deliverables.map((deliverable, deliverableIndex) => (
+                      {stream.deliverables.map((deliverable, deliverableIndex) => (
                         <div key={deliverableIndex} className="flex items-center gap-2 text-sm text-gray-700">
                           <ArrowRight className="h-3 w-3 text-gray-500" />
                           {deliverable}
@@ -307,10 +366,10 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
                   {/* Progress */}
                   <div className="mt-6">
                     <div className="flex justify-between text-sm text-gray-600 mb-2">
-                      <span>Progreso de Implementación</span>
+                      <span>Progreso Stream</span>
                       <span>0% Completado</span>
                     </div>
-                    <Progress value={0} variant={phase.priority === "Crítico" ? "danger" : phase.priority === "Alto" ? "warning" : "info"} />
+                    <Progress value={0} variant={stream.priority === "Crítico" ? "danger" : stream.priority === "Alto" ? "warning" : "info"} />
                   </div>
                 </CardContent>
               </Card>
@@ -326,44 +385,55 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <Database className="h-6 w-6 text-red-600" />
-            Ruta Crítica de Implementación
+            Dependencias Críticas entre Streams
           </h3>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {criticalPath.map((path, index) => (
-            <motion.div key={path.milestone} variants={fadeInUp}>
-              <Card variant="default" className={`border-2 ${path.risk.includes('Alto') ? 'border-red-200 bg-red-50' : 'border-orange-200 bg-orange-50'}`}>
+          {streamDependencies.map((dependency, index) => (
+            <motion.div key={dependency.milestone} {...fadeInUp}>
+              <Card variant="default" className={`border-2 ${dependency.risk.includes('Crítico') ? 'border-red-200 bg-red-50' : dependency.risk.includes('Alto') ? 'border-orange-200 bg-orange-50' : 'border-yellow-200 bg-yellow-50'}`}>
                 <CardContent className="p-6">
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <h4 className="font-semibold text-gray-900">{path.milestone}</h4>
-                      <Badge variant={path.risk.includes('Alto') ? 'destructive' : 'warning'} size="sm">
-                        {path.phase}
+                      <h4 className="font-semibold text-gray-900">{dependency.milestone}</h4>
+                      <Badge variant={dependency.risk.includes('Crítico') ? 'destructive' : dependency.risk.includes('Alto') ? 'warning' : 'secondary'} size="sm">
+                        {dependency.stream}
                       </Badge>
                     </div>
                     
-                    <div className="text-sm text-gray-600">{path.timeline}</div>
+                    <div className="text-sm text-gray-600">{dependency.timeline}</div>
                     
-                    <p className="text-sm text-gray-700">{path.description}</p>
+                    <p className="text-sm text-gray-700">{dependency.description}</p>
                     
-                    <div className={`p-3 rounded-lg ${path.risk.includes('Alto') ? 'bg-red-100 border border-red-200' : 'bg-orange-100 border border-orange-200'}`}>
-                      <h5 className={`font-medium ${path.risk.includes('Alto') ? 'text-red-900' : 'text-orange-900'} mb-1`}>
-                        Riesgo: {path.risk}
+                    <div className={`p-3 rounded-lg ${dependency.risk.includes('Crítico') ? 'bg-red-100 border border-red-200' : dependency.risk.includes('Alto') ? 'bg-orange-100 border border-orange-200' : 'bg-yellow-100 border border-yellow-200'}`}>
+                      <h5 className={`font-medium ${dependency.risk.includes('Crítico') ? 'text-red-900' : dependency.risk.includes('Alto') ? 'text-orange-900' : 'text-yellow-900'} mb-1`}>
+                        Riesgo: {dependency.risk}
                       </h5>
                     </div>
                     
-                    {path.dependencies.length > 0 && (
-                      <div>
-                        <h5 className="font-medium text-gray-900 mb-1">Dependencias</h5>
-                        <div className="text-sm text-blue-700">
-                          {path.dependencies.join(", ")}
+                    <div className="grid grid-cols-1 gap-2">
+                      {dependency.blockedBy.length > 0 && (
+                        <div>
+                          <h5 className="font-medium text-red-700 mb-1">Bloqueado por:</h5>
+                          <div className="text-sm text-red-600">
+                            {dependency.blockedBy.join(", ")}
+                          </div>
                         </div>
-                      </div>
-                    )}
+                      )}
+                      
+                      {dependency.blocks.length > 0 && (
+                        <div>
+                          <h5 className="font-medium text-blue-700 mb-1">Bloquea a:</h5>
+                          <div className="text-sm text-blue-600">
+                            {dependency.blocks.join(", ")}
+                          </div>
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </CardContent>
               </Card>
@@ -379,7 +449,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         animate="animate"
         className="space-y-6"
       >
-        <motion.div variants={fadeInUp}>
+        <motion.div {...fadeInUp}>
           <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
             <Calendar className="h-6 w-6 text-blue-600" />
             Tracking Mensual de Progreso
@@ -388,7 +458,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-7 gap-4">
           {monthlyMilestones.map((month, index) => (
-            <motion.div key={month.month} variants={fadeInUp}>
+            <motion.div key={month.month} {...fadeInUp}>
               <Card variant="default" className="text-center">
                 <CardContent className="p-4">
                   <div className="text-lg font-bold text-gray-900 mb-1">{month.month}</div>

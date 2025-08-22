@@ -37,12 +37,12 @@ export const Slide06OrganizationalTeam: React.FC = () => {
   ]
 
   const equipoTecnico = [
-    { name: "Salvador Carrillo", role: "Gerencia Sistemas (PO/PM)", assessment: "critical", level: "NO PREPARADO", issue: "No preparado para el rol" },
+    { name: "Salvador Carrillo", role: "Product Owner", assessment: "good", level: "Competente", issue: "Asignado como Product Owner" },
     { name: "Antonio Zamudio", role: "Scrum Master", assessment: "good", level: "Competente" },
     { name: "Carlos Ríos", role: "Senior Developer", assessment: "excellent", level: "React Native, Fullstack" },
     { name: "Alfredo Beltrán", role: "Junior Backoffice", assessment: "basic", level: "Fullstack" },
     { name: "Francisco Armenta", role: "Junior Backend", assessment: "basic", level: "Backend" },
-    { name: "Jorge Plazola", role: "Junior Frontend/DevSecOps", assessment: "critical", level: "SIN EXPERIENCIA" },
+    { name: "Jorge Plazola", role: "Soporte 2do Nivel / Dev Junior", assessment: "basic", level: "Asignado" },
     { name: "Marcela Cárdenas", role: "Analista/QA", assessment: "good", level: "Ingeniera Industrial" },
     { name: "Ulises Beltrán", role: "Soporte", assessment: "basic", level: "2do nivel, medio tiempo" }
   ]

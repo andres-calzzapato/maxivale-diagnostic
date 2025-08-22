@@ -86,10 +86,10 @@ export const maxivaleData = {
       "Carlos Ríos": { role: "Senior Developer", level: "Competente", description: "Senior (React Native, Fullstack)", status: "Preparado para liderar arquitectura" },
       "Alfredo Beltrán": { role: "Junior Backoffice Developer", level: "Básico", description: "Junior Backoffice (Fullstack)", status: "Requiere capacitación" },
       "Francisco Armenta": { role: "Junior Backend Developer", level: "Básico", description: "Junior Backend", status: "Requiere capacitación" },
-      "Jorge Plazola": { role: "Junior Frontend/DevSecOps", level: "Crítico", description: "Junior Frontend/DevSecOps - SIN EXPERIENCIA", status: "Reasignar a frontend básico" },
+      "Jorge Plazola": { role: "Soporte 2do Nivel / Dev Junior", level: "Básico", description: "Soporte técnico nivel 2 y desarrollo junior", status: "Asignado a soporte 2do nivel y desarrollo junior" },
       "Marcela Cárdenas": { role: "Analista/QA", level: "Competente", description: "Analista/QA (Ingeniera Industrial)", status: "Capacidad para liderar QA" },
       "Ulises Beltrán": { role: "Soporte", level: "Básico", description: "Soporte (2do nivel, medio tiempo)", status: "Requiere formación técnica" },
-      "Salvador Carrillo": { role: "Gerencia Sistemas", level: "No Preparado", description: "Gerencia Sistemas (PO/PM) - NO PREPARADO", status: "REEMPLAZAR - No apto para el rol" },
+      "Salvador Carrillo": { role: "Product Owner", level: "Competente", description: "Product Owner - Gestión de productos y requerimientos", status: "Asignado como Product Owner" },
       "Antonio Zamudio": { role: "Scrum Master", level: "Competente", description: "Scrum Master", status: "Apto para liderar desarrollo y arquitectura" }
     },
 
@@ -1357,7 +1357,7 @@ export const maxivaleData = {
               ]
             },
             {
-              name: "Infraestructura & Seguridad (DevSecOps) - Carolina Rodríguez",
+              name: "Infraestructura & Seguridad (DevSecOps) - Guiber Acosta",
               team: [
                 "DevOps Sr. + Site Reliability Engineer (SRE)",
                 "CloudOps (FinOps + Observabilidad con AI)",
@@ -1391,6 +1391,7 @@ export const maxivaleData = {
             {
               name: "Customer Success & Atención (Marcela)",
               team: [
+                "Soporte 2do Nivel (Jorge Plazola)",
                 "Chatbot N1 (IA conversacional 24/7 multiidioma)",
                 "CS Specialist N2 (casos complejos, IA resume historial cliente)",
                 "Customer Journey Analyst con IA retención (churn prevention)",
@@ -1477,10 +1478,8 @@ export const maxivaleData = {
 
     contratacionesCriticas: [
       "CTO/CPO experimentado en fintech y transformación digital",
-      "Product Owner experimentado en fintech", 
       "Data Scientist/ML Engineer para implementar soluciones de IA",
       "UX/UI Designer especializado en aplicaciones financieras",
-      "CISO para implementar estrategia de ciberseguridad Zero Trust",
       "Data Governance Specialist para compliance regulatorio",
       "Risk Management Lead especializado en Ballerine Platform para automatización de Risk Management"
     ],

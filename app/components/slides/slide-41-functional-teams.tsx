@@ -17,7 +17,7 @@ const functionalTeams = [
           { title: 'Arquitecto de Microservicios', person: 'Especialista Fintech', status: 'Pendiente' },
           { title: 'Dev Automation + AI-Assisted Development', person: 'Carlos Rios', status: 'Asignado' },
           { title: 'QA Automation + AI-Assisted Testing', person: 'Pendiente', status: 'Pendiente' },
-          { title: 'Ingenieros Backend/Frontend/Mobile', person: 'Alfredo Beltran, Francisco Armenta', status: 'Asignado' }
+          { title: 'Ingenieros Backend/Frontend/Mobile', person: 'Alfredo Beltran, Francisco Armenta, Jorge Plazola (Junior)', status: 'Asignado' }
         ],
         icon: Code,
         color: 'bg-blue-50 border-blue-200'
@@ -39,7 +39,7 @@ const functionalTeams = [
         name: 'Producto & UX',
         lead: 'Edna',
         roles: [
-          { title: 'Product Manager', person: 'Copiloto AI métricas conversión', status: 'Pendiente' },
+          { title: 'Product Manager', person: 'Salvador Carrillo', status: 'Asignado' },
           { title: 'Diseñador UX/UI', person: 'AI Design Ops', status: 'Asignado' },
           { title: 'Product Analytics Specialist', person: 'Customer journey, retention AI', status: 'Pendiente' }
         ],
@@ -48,7 +48,7 @@ const functionalTeams = [
       },
       {
         name: 'Infraestructura & Seguridad',
-        lead: 'Carolina Rodríguez',
+        lead: 'Guiber Acosta',
         roles: [
           { title: 'DevOps Sr. + SRE', person: 'Pendiente', status: 'Alto' },
           { title: 'CloudOps', person: 'FinOps + Observabilidad AI', status: 'Pendiente' },
@@ -89,6 +89,7 @@ const functionalTeams = [
         name: 'Customer Success & Atención',
         lead: 'Marcela',
         roles: [
+          { title: 'Soporte 2do Nivel', person: 'Jorge Plazola', status: 'Asignado' },
           { title: 'Chatbot N1', person: 'IA conversacional 24/7 multiidioma', status: 'Pendiente' },
           { title: 'CS Specialist N2', person: 'Casos complejos, IA resume historial', status: 'Asignado' },
           { title: 'Customer Journey Analyst', person: 'IA retención (churn prevention)', status: 'Pendiente' }

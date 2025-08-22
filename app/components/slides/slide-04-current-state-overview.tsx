@@ -165,8 +165,8 @@ export const Slide04CurrentStateOverview: React.FC = () => {
             <h3 className="text-lg font-semibold text-gray-900">👥 Equipo y Procesos</h3>
             <ul className="space-y-2 text-gray-700">
               <li>• QA completamente manual, sin testing automatizado</li>
-              <li>• Roles críticos faltantes (CTO/CPO, CISO, Product Owner)</li>
-              <li>• Salvador Carrillo (Gerente Sistemas): No preparado</li>
+              <li>• Roles críticos faltantes (CTO/CPO) - Product Owner y CISO ya asignados</li>
+              <li>• Salvador Carrillo (Product Owner): Asignado</li>
               <li>• Sin framework de desarrollo AI-First</li>
             </ul>
           </div>

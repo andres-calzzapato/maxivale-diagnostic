@@ -105,29 +105,27 @@ export const Slide25CriticalAreasPersonnel: React.FC = () => {
   const currentTeamIssues = [
     {
       person: "Salvador Carrillo",
-      role: "Gerencia Sistemas",
-      issue: "NO PREPARADO",
+      role: "Product Owner",
+      issue: "ASIGNADO",
       problems: [
-        "No se integra con equipo de desarrollo",
-        "No conoce plataformas a nivel detalle",
-        "Obsoleto en tecnologías modernas",
-        "Habla más de lo que hace",
-        "Reporta en Excel, presenta en Word"
+        "Asignado como Product Owner del equipo",
+        "Enfoque en gestión de productos y requerimientos",
+        "Coordinación con equipo de desarrollo"
       ],
-      recommendation: "Reemplazar con CTO/CPO experimentado",
-      status: "critical"
+      recommendation: "Continuar en rol de Product Owner",
+      status: "resolved"
     },
     {
       person: "Jorge Plazola",
-      role: "DevSecOps",
-      issue: "SIN EXPERIENCIA",
+      role: "Soporte 2do Nivel / Dev Junior",
+      issue: "REASIGNADO",
       problems: [
-        "Sin experiencia en DevSecOps",
-        "Conocimientos limitados en seguridad",
-        "Falta de experiencia en infraestructura"
+        "Reasignado a soporte técnico nivel 2",
+        "Desarrollo junior bajo supervisión",
+        "Enfoque en capacitación técnica"
       ],
-      recommendation: "Reasignar a Carolina con apoyo de Guiber",
-      status: "high"
+      recommendation: "Asignado a soporte 2do nivel y desarrollo junior",
+      status: "resolved"
     }
   ]
 
@@ -183,9 +181,9 @@ export const Slide25CriticalAreasPersonnel: React.FC = () => {
           <div>
             <h3 className="font-semibold text-red-900 mb-2">Crisis de Liderazgo Técnico</h3>
             <p className="text-red-800">
-              <strong>Sin CTO/CPO, sin Product Owner, sin CISO</strong> - MaxiVale carece del liderazgo técnico 
-              estratégico necesario para ejecutar la transformación AI-First. <strong>Salvador Carrillo no está preparado</strong> 
-              para liderar esta transformación tecnológica crítica.
+              <strong>Sin CTO/CPO, CISO asignado (Guiber), Product Owner asignado (Salvador)</strong> - MaxiVale ha mejorado 
+              su estructura de liderazgo técnico con la asignación del Product Owner y la designación de Guiber Acosta como 
+              responsable de infraestructura y seguridad. Aún se requiere CTO/CPO para completar la transformación AI-First.
             </p>
           </div>
         </div>
@@ -372,16 +370,16 @@ export const Slide25CriticalAreasPersonnel: React.FC = () => {
             <h4 className="font-medium text-blue-800 mb-3">Mes 1 (Crítico)</h4>
             <ul className="text-sm text-blue-700 space-y-1">
               <li>• CTO/CPO: Liderazgo técnico</li>
-              <li>• Product Owner: Dirección productos</li>
-              <li>• Reemplazo Salvador Carrillo</li>
+              <li>✅ Product Owner: Salvador Carrillo asignado</li>
+              <li>✅ Infraestructura & Seguridad: Guiber Acosta</li>
             </ul>
           </div>
           <div>
             <h4 className="font-medium text-blue-800 mb-3">Mes 2-3 (Alto)</h4>
             <ul className="text-sm text-blue-700 space-y-1">
-              <li>• CISO: Estrategia ciberseguridad</li>
+              <li>✅ CISO: Guiber Acosta (Infraestructura & Seguridad)</li>
               <li>• Data Scientist: AI/ML capabilities</li>
-              <li>• Reasignación Jorge Plazola</li>
+              <li>✅ Jorge Plazola: Asignado a soporte 2do nivel</li>
             </ul>
           </div>
           <div>
