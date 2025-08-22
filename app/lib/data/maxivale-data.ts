@@ -17,7 +17,7 @@ export const maxivaleData = {
       generalManager: "Ernesto Ramos",
       proposedStructure: {
         ceo: "Teodoro Salazar",
-        cos: "Pendiente asignar", 
+        cos: "Ernesto Ramos", 
         crco: "Heraclio y Kimberly",
         cto: "Andrés",
         coo: "Sergio Valenzuela",
@@ -1162,7 +1162,7 @@ export const maxivaleData = {
           kpis: ["ROE >15%", "Disponibilidad Sistema >99.9%", "0 incidentes críticos de seguridad", "AI Model Accuracy >95%"]
         },
         cos: {
-          name: "Chief of Staff (COS) - Pendiente asignar",
+          name: "Chief of Staff (COS) - Gerente General (Ernesto Ramos)",
           objetivo: "Optimizar la coordinación estratégica y visibilidad predictiva con dashboards AI en tiempo real",
           keyResults: [
             "Implementar 44 KPIs críticos en tiempo real con alertas automáticas para C-Level",
@@ -1292,8 +1292,8 @@ export const maxivaleData = {
           responsibilities: "Visión, estrategia global, stakeholders e inversionistas, cultura AI-First, crecimiento sostenible, expansión geográfica"
         },
         cos: {
-          name: "Chief of Staff (COS) - Pendiente asignar", 
-          responsibilities: "Dashboards predictivos AI y coordinación estratégica"
+          name: "Chief of Staff (COS) - Gerente General (Ernesto Ramos)", 
+          responsibilities: "Coordinación estratégica C-Level, dashboards predictivos AI y métricas tiempo real, gestión de operaciones diarias como brazo derecho del CEO, visibilidad transversal y seguimiento de iniciativas estratégicas"
         },
         crco: {
           name: "Chief Risk & Compliance Officer (CRCO) - Heraclio y Kimberly",

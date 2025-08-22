@@ -22,13 +22,14 @@ const cLevelStructure = {
         color: 'bg-purple-50 border-purple-200'
       },
       {
-        position: 'Chief of Staff (COS)',
-        name: 'Pendiente Asignar',
+        position: 'Chief of Staff (COS) - Gerente General',
+        name: 'Ernesto Ramos',
         responsibilities: [
+          'Coordinación estratégica C-Level',
           'Dashboards predictivos AI',
-          'Coordinación estratégica',
-          'Visibilidad C-Level',
-          'Métricas tiempo real'
+          'Gestión operaciones diarias como brazo derecho del CEO',
+          'Visibilidad transversal y seguimiento iniciativas estratégicas',
+          'Facilitador comunicación CEO-equipos operativos'
         ],
         icon: Users,
         color: 'bg-blue-50 border-blue-200'
@@ -168,7 +169,7 @@ export default function Slide40CLevelStructure() {
                           </div>
                           <div>
                             <CardTitle className="text-lg text-slate-800">{role.position}</CardTitle>
-                            <Badge variant={role.name === 'Pendiente Asignar' ? 'destructive' : 'secondary'} className="mt-1">
+                            <Badge variant="secondary" className="mt-1">
                               {role.name}
                             </Badge>
                           </div>

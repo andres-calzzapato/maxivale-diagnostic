@@ -4,7 +4,7 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { maxivaleData } from '@/lib/data/maxivale-data'
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle, Clock, Rocket, Target, Zap } from 'lucide-react'
+import { ArrowRight, CheckCircle, Clock, Crown, Rocket, Target, Users, Zap } from 'lucide-react'
 import React from 'react'
 
 const fadeInUp = {
@@ -116,6 +116,324 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           <span className="font-semibold text-green-600"> Ballerine Platform</span> y 
           <span className="font-semibold text-red-600"> DevSecOps</span> para maximizar eficiencia y reducir time-to-market.
         </p>
+      </motion.div>
+
+      {/* Team Kickoff Section */}
+      <motion.div 
+        className="bg-gradient-to-r from-indigo-50 to-purple-50 rounded-2xl p-8"
+        {...fadeInUp}
+        transition={{ delay: 0.15 }}
+      >
+        <div className="flex items-center gap-3 mb-6">
+          <div className="bg-indigo-500 rounded-xl p-3">
+            <Users className="h-6 w-6 text-white" />
+          </div>
+          <h2 className="text-2xl font-bold text-gray-900">Kickoff (Team) - Fase Preparatoria</h2>
+        </div>
+        
+        {/* Estructura de Roles Propuesta - Expandida */}
+        <div className="bg-white rounded-xl p-6 border border-indigo-200 mb-6">
+          <h3 className="font-semibold text-indigo-700 mb-6 flex items-center gap-2">
+            <Crown className="h-6 w-6" />
+            Estructura Organizacional Completa Propuesta
+          </h3>
+          
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {/* Nivel 1 - Dirección Estratégica */}
+            <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
+              <h4 className="font-medium text-purple-900 mb-3 flex items-center gap-2">
+                <Crown className="h-4 w-4" />
+                Nivel 1 - Dirección Estratégica
+              </h4>
+              <ul className="text-sm text-purple-800 space-y-1">
+                <li>• <strong>CEO:</strong> Teodoro Salazar (Visión AI-First)</li>
+                <li>• <strong>COS:</strong> Ernesto Ramos - Gerente General (Coordinación Estratégica)</li>
+                <li>• <strong>CRCO:</strong> Heraclio & Kimberly (Compliance CNBV/UIF)</li>
+              </ul>
+            </div>
+
+            {/* Nivel 2 - C-Level Ejecutivo */}
+            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+              <h4 className="font-medium text-blue-900 mb-3 flex items-center gap-2">
+                <Users className="h-4 w-4" />
+                Nivel 2 - C-Level Ejecutivo
+              </h4>
+              <ul className="text-sm text-blue-800 space-y-1">
+                <li>• <strong>CTO/CPO:</strong> Andrés (AI-First Technology)</li>
+                <li>• <strong>COO:</strong> Sergio Valenzuela (Operaciones AI)</li>
+                <li>• <strong>CFO/CGO:</strong> Carolina (Finanzas & Growth)</li>
+                <li>• <strong>CISO:</strong> Guiber (Security Zero Trust)</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Nivel 3 - Jefaturas Funcionales */}
+          <div className="mt-6">
+            <h4 className="font-medium text-gray-900 mb-4 flex items-center gap-2">
+              <Target className="h-5 w-5 text-green-600" />
+              Nivel 3 - Jefaturas Funcionales Expandidas
+            </h4>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {/* Tecnología & Producto */}
+              <div className="bg-green-50 p-4 rounded-lg border border-green-200">
+                <h5 className="font-medium text-green-900 mb-2">Tecnología & Producto (CTO/CPO)</h5>
+                <ul className="text-xs text-green-800 space-y-1">
+                  <li>• <strong>Desarrollo & Arquitectura:</strong> Antonio Zamudio</li>
+                  <li>&nbsp;&nbsp;- Tech Lead: Carlos Rios</li>
+                  <li>&nbsp;&nbsp;- Engineers: Carlos Rios, Alfredo Beltran, Francisco Armenta</li>
+                  <li>• <strong>Datos e IA (Core AI Hub):</strong> Pendiente</li>
+                  <li>&nbsp;&nbsp;- Data Science Lead, ML Engineer, Data Engineer</li>
+                  <li>• <strong>Producto & UX:</strong> Edna</li>
+                  <li>&nbsp;&nbsp;- Product Manager: Salvador Carrillo</li>
+                  <li>&nbsp;&nbsp;- UX/UI Designer, Product Analytics Specialist</li>
+                  <li>• <strong>DevSecOps:</strong> Guiber Acosta</li>
+                  <li>&nbsp;&nbsp;- DevOps Sr., CloudOps, Security Engineer</li>
+                </ul>
+              </div>
+
+              {/* Operaciones & Riesgo */}
+              <div className="bg-orange-50 p-4 rounded-lg border border-orange-200">
+                <h5 className="font-medium text-orange-900 mb-2">Operaciones & Riesgo (COO)</h5>
+                <ul className="text-xs text-orange-800 space-y-1">
+                  <li>• <strong>Originación & Crédito:</strong> Cecilia Bringas</li>
+                  <li>&nbsp;&nbsp;- Analista Crédito Sr/Jr, Fraud Prevention, KYC/AML</li>
+                  <li>• <strong>Cobranza Inteligente:</strong> Francisco</li>
+                  <li>&nbsp;&nbsp;- Estratega Cobranza, Automatización AI, Collections Analytics</li>
+                  <li>• <strong>Customer Success:</strong> Marcela</li>
+                  <li>&nbsp;&nbsp;- Soporte N2 (Jorge Plazola), Chatbot AI, Voice of Customer</li>
+                </ul>
+              </div>
+
+              {/* Finanzas y Crecimiento */}
+              <div className="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                <h5 className="font-medium text-yellow-900 mb-2">Finanzas & Crecimiento (CFO/CGO)</h5>
+                <ul className="text-xs text-yellow-800 space-y-1">
+                  <li>• <strong>Finanzas & Administración:</strong> Asignado</li>
+                  <li>&nbsp;&nbsp;- Contador General, Analista Tesorería, Internal Audit</li>
+                  <li>• <strong>Recursos Humanos:</strong> Pendiente</li>
+                  <li>&nbsp;&nbsp;- RRHH Generalista, People Analytics, Culture & Learning</li>
+                  <li>• <strong>Growth Marketing:</strong> Pendiente</li>
+                  <li>&nbsp;&nbsp;- Digital Marketing, SEO/Content, Growth Hacker, Partnerships</li>
+                </ul>
+              </div>
+
+              {/* Jurídica & Compliance */}
+              <div className="bg-red-50 p-4 rounded-lg border border-red-200">
+                <h5 className="font-medium text-red-900 mb-2">Jurídica & Compliance (CRCO)</h5>
+                <ul className="text-xs text-red-800 space-y-1">
+                  <li>• <strong>RegTech & Compliance:</strong> Automation</li>
+                  <li>&nbsp;&nbsp;- RegTech Specialist, AML/PLD Officer, KYC Operations</li>
+                  <li>• <strong>Legal & Data Governance:</strong> DPO</li>
+                  <li>&nbsp;&nbsp;- Abogado Interno, Data Protection Officer, Legal Operations</li>
+                  <li>• <strong>Risk Management:</strong> Credit & Operational</li>
+                  <li>&nbsp;&nbsp;- Credit Risk Manager, Operational Risk, Model Risk Validator</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Nivel 4 & Contrataciones Críticas */}
+          <div className="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
+              <h5 className="font-medium text-gray-900 mb-2 flex items-center gap-2">
+                <Zap className="h-4 w-4" />
+                Nivel 4 - Soporte Expandido
+              </h5>
+              <ul className="text-xs text-gray-700 space-y-1">
+                <li>• Soporte Técnico & Operaciones (Marcela)</li>
+                <li>• IT Helpdesk con IA diagnóstica</li>
+                <li>• BackOffice Operations (RPA + IA)</li>
+                <li>• Servicios Externos Estratégicos</li>
+              </ul>
+            </div>
+
+            <div className="bg-amber-50 p-4 rounded-lg border border-amber-200">
+              <h5 className="font-medium text-amber-900 mb-2 flex items-center gap-2">
+                <Target className="h-4 w-4" />
+                Contrataciones Críticas Pendientes
+              </h5>
+              <ul className="text-xs text-amber-800 space-y-1">
+                <li>• Data Scientist/ML Engineer (Core AI Hub)</li>
+                <li>• UX/UI Designer (aplicaciones financieras)</li>
+                <li>• Data Governance Specialist</li>
+                <li>• Risk Management Lead (Ballerine)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+          {/* Plan de Capacitación */}
+          <div className="bg-white rounded-xl p-6 border border-indigo-200">
+            <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
+              <Target className="h-5 w-5" />
+              Plan de Capacitación AI-First
+            </h3>
+            <div className="space-y-3">
+              <div className="bg-amber-50 p-3 rounded-lg border border-amber-200">
+                <h4 className="font-medium text-amber-900 mb-2">Semana 1-2: AI Foundations</h4>
+                <ul className="text-sm text-amber-800 space-y-1">
+                  <li>• Workshop Cursor IDE & AI Pair Programming</li>
+                  <li>• Perplexity AI para research & documentation</li>
+                  <li>• GitHub & Plane project management</li>
+                </ul>
+              </div>
+              <div className="bg-green-50 p-3 rounded-lg border border-green-200">
+                <h4 className="font-medium text-green-900 mb-2">Semana 3-4: Technical Skills</h4>
+                <ul className="text-sm text-green-800 space-y-1">
+                  <li>• Kubernetes & DevSecOps fundamentals</li>
+                  <li>• Apache Superset & Analytics workflows</li>
+                  <li>• Ballerine Platform & Risk Management</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Nuevo Stack Tecnológico */}
+        <div className="bg-white rounded-xl p-6 border border-indigo-200 mb-6">
+          <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
+            <Zap className="h-5 w-5" />
+            Nuevo Stack Tecnológico AI-First
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
+              <h4 className="font-medium text-purple-900 mb-3">AI Development</h4>
+              <div className="flex flex-wrap gap-1">
+                {["Cursor IDE", "Task Master AI", "MCP Protocol", "GitHub Copilot", "Perplexity"].map((tech, idx) => (
+                  <Badge key={idx} variant="outline" className="text-xs bg-purple-100">
+                    {tech}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+              <h4 className="font-medium text-blue-900 mb-3">Infrastructure</h4>
+              <div className="flex flex-wrap gap-1">
+                {["Kubernetes", "Ory Stack", "Pulumi IaC", "GitOps", "Prometheus"].map((tech, idx) => (
+                  <Badge key={idx} variant="outline" className="text-xs bg-blue-100">
+                    {tech}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+            <div className="bg-green-50 p-4 rounded-lg border border-green-200">
+              <h4 className="font-medium text-green-900 mb-3">Data & Analytics</h4>
+              <div className="flex flex-wrap gap-1">
+                {["Apache Superset", "MariaDB", "Redis", "Ballerine", "GraphQL"].map((tech, idx) => (
+                  <Badge key={idx} variant="outline" className="text-xs bg-green-100">
+                    {tech}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* AI-First Workflow */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="bg-white rounded-xl p-6 border border-indigo-200">
+            <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
+              <Rocket className="h-5 w-5" />
+              Forma de Trabajar AI-First
+            </h3>
+            <div className="space-y-3">
+              <div className="flex items-start gap-3">
+                <div className="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</div>
+                <div>
+                  <div className="font-medium text-gray-900">PRD AI-Assisted</div>
+                  <div className="text-sm text-gray-600">Business Users + Perplexity research</div>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <div className="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</div>
+                <div>
+                  <div className="font-medium text-gray-900">Development AI-Accelerated</div>
+                  <div className="text-sm text-gray-600">Cursor IDE + Task Master AI integration</div>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <div className="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</div>
+                <div>
+                  <div className="font-medium text-gray-900">Continuous Deployment</div>
+                  <div className="text-sm text-gray-600">GitOps + Kubernetes automation</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-xl p-6 border border-indigo-200">
+            <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
+              <CheckCircle className="h-5 w-5" />
+              Cronograma Kickoff
+            </h3>
+            <div className="space-y-3">
+              <div className="bg-red-50 p-3 rounded-lg border border-red-200">
+                <div className="font-medium text-red-900">Día 1-3: Team Assembly</div>
+                <div className="text-sm text-red-800">Presentación roles, estructura, objetivos</div>
+              </div>
+              <div className="bg-orange-50 p-3 rounded-lg border border-orange-200">
+                <div className="font-medium text-orange-900">Día 4-7: Stack Training</div>
+                <div className="text-sm text-orange-800">Capacitación intensiva tecnologías core</div>
+              </div>
+              <div className="bg-green-50 p-3 rounded-lg border border-green-200">
+                <div className="font-medium text-green-900">Día 8-10: Environment Setup</div>
+                <div className="text-sm text-green-800">Configuración herramientas & workflows</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Alcance del Kickoff */}
+        <div className="mt-6 bg-indigo-100 rounded-xl p-6 border border-indigo-200">
+          <h3 className="font-semibold text-indigo-700 mb-4">📊 Alcance del Kickoff Team MaxiVale</h3>
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-4 text-sm mb-4">
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">45+</div>
+              <div className="text-indigo-800">Total Personas</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">7</div>
+              <div className="text-indigo-800">C-Level Roles</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">12</div>
+              <div className="text-indigo-800">Jefaturas</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">25+</div>
+              <div className="text-indigo-800">Especialistas</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">5</div>
+              <div className="text-indigo-800">Contrataciones Críticas</div>
+            </div>
+          </div>
+        </div>
+
+        {/* Kickoff Success Metrics */}
+        <div className="mt-6 bg-indigo-100 rounded-xl p-6 border border-indigo-200">
+          <h3 className="font-semibold text-indigo-700 mb-4">🎯 Métricas de Éxito del Kickoff</h3>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">100%</div>
+              <div className="text-indigo-800">Team Engagement</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">90%+</div>
+              <div className="text-indigo-800">Tool Proficiency</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">10 Days</div>
+              <div className="text-indigo-800">Setup Completo</div>
+            </div>
+            <div className="text-center">
+              <div className="font-bold text-indigo-600">0 Blocker</div>
+              <div className="text-indigo-800">Ready to Start</div>
+            </div>
+          </div>
+        </div>
       </motion.div>
 
       {/* Timeline Overview */}
@@ -436,21 +754,24 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
         {...fadeInUp}
         transition={{ delay: 1.4 }}
       >
-        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Roadmap Paralelo: Máxima Eficiencia y Velocidad con AI-First PRD</h3>
+        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Kickoff Team Completo + Roadmap Paralelo: Transformación AI-First Integral</h3>
         <p className="text-blue-700 max-w-4xl mx-auto">
-          El roadmap de <span className="font-semibold">5 streams paralelos</span> en <span className="font-semibold">6-8 meses</span> maximiza eficiencia 
-          con desarrollo <span className="font-semibold"> concurrente especializado</span>: 
+          El <span className="font-semibold text-indigo-600">Kickoff Team MaxiVale (45+ personas)</span> presenta la 
+          <span className="font-semibold"> estructura organizacional completa</span> para implementar el roadmap de 
+          <span className="font-semibold">5 streams paralelos</span> en <span className="font-semibold">6-8 meses</span>: 
           <span className="font-semibold text-amber-600"> AI First PRD Creation</span> (2M),
           <span className="font-semibold text-purple-600"> AI-First Tools</span> (6M), 
           <span className="font-semibold text-blue-600"> Apache Superset</span> (4M), 
           <span className="font-semibold text-green-600"> Ballerine Platform</span> (5M) y 
           <span className="font-semibold text-red-600"> DevSecOps</span> (8M). 
-          El nuevo stream <span className="font-semibold text-amber-600">PRD permitirá a Key Business Users crear documentación</span> con 
-          <span className="font-semibold">Perplexity/Cursor/GitHub/Mermaid/Plane</span> para posteriormente usar 
-          <span className="font-semibold">Tempo/Cursor en diseño basado en PRD</span>. 
-          Esta estrategia reduce <span className="font-semibold">40% el tiempo de implementación</span>, 
-          habilita <span className="font-semibold"> entrega incremental de valor</span> y 
-          asegura <span className="font-semibold"> transformación AI-First líder</span> en fintech mexicano.
+          Incluye <span className="font-semibold text-purple-600">7 C-Level roles</span>, 
+          <span className="font-semibold text-green-600">12 jefaturas funcionales</span>, 
+          <span className="font-semibold text-orange-600">25+ especialistas</span> y 
+          <span className="font-semibold text-red-600">5 contrataciones críticas</span>. 
+          El <span className="font-semibold text-indigo-600">plan de capacitación AI-First de 10 días</span> 
+          asegura <span className="font-semibold">90%+ tool proficiency</span> y 
+          <span className="font-semibold text-green-600">100% team engagement</span> para una 
+          <span className="font-semibold"> transformación AI-First líder</span> en fintech mexicano.
         </p>
       </motion.div>
     </div>
