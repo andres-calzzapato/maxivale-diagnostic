@@ -14,8 +14,16 @@ const fadeInUp = {
 }
 
 export const Slide42ImplementationRoadmap: React.FC = () => {
-  // 4 Streams Paralelos de Implementación
+  // 5 Streams Paralelos de Implementación (incluyendo PRD)
   const parallelStreams = [
+    {
+      stream: "AI First PRD Creation",
+      color: "bg-amber-500",
+      focus: "Product Requirements Documentation",
+      tools: ["Perplexity", "Cursor", "GitHub", "Mermaid", "Plane"],
+      duration: "2 meses",
+      priority: "Crítico"
+    },
     {
       stream: "AI-First Development",
       color: "bg-purple-500",
@@ -28,7 +36,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
       stream: "Analytics & BI",
       color: "bg-blue-500", 
       focus: "Apache Superset",
-      tools: ["Superset", "PostgreSQL", "Redis", "Nginx"],
+      tools: ["Superset", "MariaDB", "Redis", "GraphQL"],
       duration: "4 meses",
       priority: "Alto"
     },
@@ -44,7 +52,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
       stream: "DevSecOps",
       color: "bg-red-500",
       focus: "Seguridad & CI/CD",
-      tools: ["Kubernetes", "Ory Stack", "ArgoCD", "SonarQube"],
+      tools: ["Kubernetes", "Ory Stack", "Pulumi IaC", "GitOps"],
       duration: "8 meses",
       priority: "Crítico"
     }
@@ -52,12 +60,18 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
 
   const timeline = [
     { month: "M1-2", phase: "Fundación & Setup", color: "bg-red-500", focus: "Infrastructure & Security" },
-    { month: "M3-4", phase: "Desarrollo Paralelo", color: "bg-orange-500", focus: "4 Streams concurrentes" },
+    { month: "M3-4", phase: "Desarrollo Paralelo", color: "bg-orange-500", focus: "5 Streams concurrentes" },
     { month: "M5-6", phase: "Integración", color: "bg-blue-500", focus: "Convergencia de streams" },
     { month: "M7-8", phase: "Optimización", color: "bg-green-500", focus: "Performance & Scale" }
   ]
 
   const successMetrics = [
+    {
+      metric: "AI-First PRD Creation",
+      current: "Manual documentation",
+      target: "AI-assisted PRD with Perplexity/Cursor",
+      timeline: "2 meses"
+    },
     {
       metric: "AI Development Acceleration",
       current: "Manual coding",
@@ -79,7 +93,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
     {
       metric: "Deployment Frequency",
       current: "Weekly releases",
-      target: "Daily CI/CD",
+      target: "Daily GitOps deployments",
       timeline: "3 meses"
     }
   ]
@@ -92,13 +106,14 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           Roadmap de Implementación
         </div>
         <h1 className="text-4xl font-bold text-gray-900 mb-4">
-          Implementación en 4 Streams Paralelos
+          Implementación en 5 Streams Paralelos con AI-First PRD
         </h1>
         <p className="text-xl text-gray-600 max-w-4xl mx-auto">
-          Roadmap optimizado con <span className="font-semibold text-purple-600">desarrollo concurrente</span> en 4 líneas de trabajo: 
-          <span className="font-semibold text-blue-600"> AI-First Tools</span>, 
-          <span className="font-semibold text-green-600"> Apache Superset</span>, 
-          <span className="font-semibold text-orange-600"> Ballerine Platform</span> y 
+          Roadmap optimizado con <span className="font-semibold text-purple-600">desarrollo concurrente</span> en 5 líneas de trabajo: 
+          <span className="font-semibold text-amber-600"> AI First PRD Creation</span>,
+          <span className="font-semibold text-purple-600"> AI-First Tools</span>, 
+          <span className="font-semibold text-blue-600"> Apache Superset</span>, 
+          <span className="font-semibold text-green-600"> Ballerine Platform</span> y 
           <span className="font-semibold text-red-600"> DevSecOps</span> para maximizar eficiencia y reducir time-to-market.
         </p>
       </motion.div>
@@ -346,20 +361,93 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
         </div>
       </motion.div>
 
+      {/* AI First PRD Workflow */}
+      <motion.div 
+        className="bg-gradient-to-r from-amber-50 to-yellow-50 rounded-2xl p-8"
+        {...fadeInUp}
+        transition={{ delay: 1.3 }}
+      >
+        <div className="flex items-center gap-3 mb-6">
+          <div className="bg-amber-500 rounded-xl p-3">
+            <Target className="h-6 w-6 text-white" />
+          </div>
+          <h2 className="text-2xl font-bold text-gray-900">AI First PRD Creation: Nuevo Workflow</h2>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white rounded-xl p-6 border border-amber-200">
+            <h3 className="font-semibold text-amber-700 mb-4">👥 Key Business Users</h3>
+            <ul className="space-y-2 text-sm text-gray-600">
+              <li>• Identifican necesidades del negocio</li>
+              <li>• Definen objetivos y alcance</li>
+              <li>• Proporcionan contexto de dominio</li>
+              <li>• Validan requisitos funcionales</li>
+            </ul>
+          </div>
+          
+          <div className="bg-white rounded-xl p-6 border border-amber-200">
+            <h3 className="font-semibold text-amber-700 mb-4">🎯 Product Owner (Apoyo)</h3>
+            <ul className="space-y-2 text-sm text-gray-600">
+              <li>• <strong>Perplexity:</strong> Research de best practices</li>
+              <li>• <strong>Cursor:</strong> AI-assisted documentation</li>
+              <li>• <strong>GitHub:</strong> Version control & collaboration</li>
+              <li>• <strong>Mermaid:</strong> Diagramas arquitectura</li>
+              <li>• <strong>Plane:</strong> Project management</li>
+            </ul>
+          </div>
+          
+          <div className="bg-white rounded-xl p-6 border border-amber-200">
+            <h3 className="font-semibold text-amber-700 mb-4">🔄 Diseño Basado en PRD</h3>
+            <ul className="space-y-2 text-sm text-gray-600">
+              <li>• <strong>Tempo:</strong> Time tracking & planning</li>
+              <li>• <strong>Cursor:</strong> AI-assisted development</li>
+              <li>• PRD como input para diseño</li>
+              <li>• Iteración continua basada en feedback</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-6 bg-amber-100 rounded-xl p-6 border border-amber-200">
+          <h3 className="font-semibold text-amber-700 mb-4">🚀 Proceso AI-First PRD (2 meses)</h3>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
+            <div>
+              <span className="font-medium text-amber-600">Semana 1-2:</span>
+              <span className="text-gray-600 ml-1">Requirements gathering con Perplexity research</span>
+            </div>
+            <div>
+              <span className="font-medium text-amber-600">Semana 3-4:</span>
+              <span className="text-gray-600 ml-1">AI-assisted documentation con Cursor</span>
+            </div>
+            <div>
+              <span className="font-medium text-amber-600">Semana 5-6:</span>
+              <span className="text-gray-600 ml-1">Architecture diagrams con Mermaid</span>
+            </div>
+            <div>
+              <span className="font-medium text-amber-600">Semana 7-8:</span>
+              <span className="text-gray-600 ml-1">Project setup en Plane + handoff</span>
+            </div>
+          </div>
+        </div>
+      </motion.div>
+
       {/* Bottom Summary */}
       <motion.div 
         className="text-center bg-blue-50 rounded-2xl p-6 border border-blue-200"
         {...fadeInUp}
         transition={{ delay: 1.4 }}
       >
-        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Roadmap Paralelo: Máxima Eficiencia y Velocidad</h3>
+        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Roadmap Paralelo: Máxima Eficiencia y Velocidad con AI-First PRD</h3>
         <p className="text-blue-700 max-w-4xl mx-auto">
-          El roadmap de <span className="font-semibold">4 streams paralelos</span> en <span className="font-semibold">6-8 meses</span> maximiza eficiencia 
+          El roadmap de <span className="font-semibold">5 streams paralelos</span> en <span className="font-semibold">6-8 meses</span> maximiza eficiencia 
           con desarrollo <span className="font-semibold"> concurrente especializado</span>: 
+          <span className="font-semibold text-amber-600"> AI First PRD Creation</span> (2M),
           <span className="font-semibold text-purple-600"> AI-First Tools</span> (6M), 
           <span className="font-semibold text-blue-600"> Apache Superset</span> (4M), 
           <span className="font-semibold text-green-600"> Ballerine Platform</span> (5M) y 
           <span className="font-semibold text-red-600"> DevSecOps</span> (8M). 
+          El nuevo stream <span className="font-semibold text-amber-600">PRD permitirá a Key Business Users crear documentación</span> con 
+          <span className="font-semibold">Perplexity/Cursor/GitHub/Mermaid/Plane</span> para posteriormente usar 
+          <span className="font-semibold">Tempo/Cursor en diseño basado en PRD</span>. 
           Esta estrategia reduce <span className="font-semibold">40% el tiempo de implementación</span>, 
           habilita <span className="font-semibold"> entrega incremental de valor</span> y 
           asegura <span className="font-semibold"> transformación AI-First líder</span> en fintech mexicano.

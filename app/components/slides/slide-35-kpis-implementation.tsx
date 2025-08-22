@@ -172,7 +172,7 @@ export const Slide35KPIsImplementation: React.FC = () => {
           <div>
             <h3 className="font-semibold text-blue-900 mb-2">Stack Tecnológico Moderno</h3>
             <p className="text-blue-800">
-              Implementación con <strong>Apache Superset + Prometheus + Grafana + DragonflyDB</strong> 
+              Implementación con <strong>Apache Superset + Prometheus + Grafana + Redis</strong> 
               para dashboards ejecutivos, monitoreo tiempo real y analytics predictivo con IA integrada.
             </p>
           </div>

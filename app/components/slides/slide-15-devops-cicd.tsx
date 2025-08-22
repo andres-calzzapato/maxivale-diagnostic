@@ -20,7 +20,7 @@ export const Slide15DevOpsCICD: React.FC = () => {
       target: 4,
       evidence: "Docker Swarm básico, sin automatización",
       observations: "CI/CD manual, propenso a errores",
-      recommendations: "Implementar GitHub Actions + ArgoCD",
+      recommendations: "Implementar GitHub Actions + GitOps",
       priority: "Critical"
     },
     {

@@ -22,8 +22,37 @@ const staggerContainer = {
 }
 
 export const Slide43ImplementationRoadmapPhases: React.FC = () => {
-  // 4 Streams Paralelos Detallados
+  // 5 Streams Paralelos Detallados (incluyendo PRD)
   const parallelStreamPhases = [
+    {
+      stream: "AI First PRD Creation",
+      icon: Target,
+      color: "from-amber-500 to-yellow-600",
+      priority: "Crítico",
+      duration: "2 meses",
+      lead: "Key Business Users + Product Owner",
+      keyMilestones: [
+        "Requirements gathering con Perplexity AI research",
+        "AI-assisted documentation con Cursor IDE",
+        "Architecture diagrams con Mermaid integration",
+        "Project management setup en Plane platform",
+        "PRD handoff para Tempo/Cursor design workflow"
+      ],
+      successCriteria: [
+        "100% key requirements documentados",
+        "AI-assisted documentation 90% accuracy",
+        "Architecture diagrams completamente detallados", 
+        "Project workflows establecidos en Plane"
+      ],
+      technologies: ["Perplexity", "Cursor", "GitHub", "Mermaid", "Plane", "Tempo"],
+      deliverables: [
+        "Product Requirements Document completo",
+        "Architecture diagrams técnicos",
+        "Project management workflows",
+        "Documentation AI-assisted templates",
+        "Handoff package para development"
+      ]
+    },
     {
       stream: "AI-First Development",
       icon: Bot,
@@ -62,7 +91,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
       lead: "Data Team + Business Intelligence",
       keyMilestones: [
         "Apache Superset deployment en Kubernetes",
-        "PostgreSQL data warehouse optimizado",
+        "MariaDB data warehouse optimizado",
         "Redis caching layer para real-time analytics",
         "Executive dashboards completamente funcionales",
         "Self-service analytics para todas las áreas"
@@ -73,7 +102,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         "100% dashboard automation",
         "Self-service adoption >80%"
       ],
-      technologies: ["Apache Superset", "PostgreSQL", "Redis", "Nginx", "Apache Kafka", "dbt"],
+      technologies: ["Apache Superset", "MariaDB", "Redis", "GraphQL", "Apache Kafka", "dbt"],
       deliverables: [
         "Data warehouse architecture",
         "Real-time ETL pipelines",
@@ -102,7 +131,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         "95%+ compliance score CNBV/UIF",
         "90% reduction manual review time"
       ],
-      technologies: ["Ballerine", "Workflow Engine", "Metamap", "PostgreSQL", "Redis", "Kafka"],
+      technologies: ["Ballerine", "Workflow Engine", "Metamap", "MariaDB", "DragonflyDB", "Kafka"],
       deliverables: [
         "KYC workflow automation",
         "Risk scoring algorithms", 
@@ -121,8 +150,8 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
       keyMilestones: [
         "Kubernetes 1.33 production ready en GKE",
         "Ory Stack (Kratos, Hydra, Keto) completamente implementado",
-        "ArgoCD GitOps workflows operativos",
-        "SonarQube quality gates automatizados",
+        "Pulumi IaC workflows operativos",
+        "GitOps quality gates automatizados",
         "Zero Trust security architecture activa"
       ],
       successCriteria: [
@@ -131,7 +160,7 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
         "Daily deployment capability",
         "100% Infrastructure as Code"
       ],
-      technologies: ["Kubernetes", "Ory Stack", "ArgoCD", "SonarQube", "Prometheus", "Grafana"],
+      technologies: ["Kubernetes", "Ory Stack", "Pulumi IaC", "GitOps", "Prometheus", "Grafana"],
       deliverables: [
         "Production Kubernetes cluster",
         "Zero Trust security implementation",
@@ -143,6 +172,16 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
   ]
 
   const streamDependencies = [
+    {
+      milestone: "AI First PRD Foundation",
+      stream: "AI First PRD Creation",
+      timeline: "Semana 1-8",
+      dependencies: [],
+      description: "Requirements gathering + AI-assisted documentation con Perplexity/Cursor",
+      risk: "Crítico - Foundation para product development workflow",
+      blockedBy: [],
+      blocks: ["AI-First Development", "Analytics & BI", "Risk Management"]
+    },
     {
       milestone: "DevSecOps Foundation",
       stream: "DevSecOps",
@@ -157,30 +196,30 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
       milestone: "AI Development Environment", 
       stream: "AI-First Development",
       timeline: "Semana 4-12",
-      dependencies: ["DevSecOps Foundation"],
-      description: "AI Cursor + Task Master AI + MCP setup sobre Kubernetes",
+      dependencies: ["DevSecOps Foundation", "AI First PRD Foundation"],
+      description: "AI Cursor + Task Master AI + MCP setup con PRDs como input",
       risk: "Alto - Acelera todos los otros desarrollos",
-      blockedBy: ["DevSecOps"],
+      blockedBy: ["DevSecOps", "AI First PRD Creation"],
       blocks: []
     },
     {
       milestone: "Superset Analytics Platform",
       stream: "Analytics & BI",
       timeline: "Semana 6-14",
-      dependencies: ["DevSecOps Foundation"],
-      description: "Apache Superset + PostgreSQL + Redis deployment",
-      risk: "Medio - Independiente pero necesita infrastructure base",
-      blockedBy: ["DevSecOps"],
+      dependencies: ["DevSecOps Foundation", "AI First PRD Foundation"],
+      description: "Apache Superset + MariaDB + Redis deployment basado en PRDs",
+      risk: "Medio - Necesita infrastructure base y PRD requirements",
+      blockedBy: ["DevSecOps", "AI First PRD Creation"],
       blocks: []
     },
     {
       milestone: "Ballerine Risk Platform",
       stream: "Risk Management",
       timeline: "Semana 8-18",
-      dependencies: ["DevSecOps Foundation", "AI Development Environment"],
-      description: "Ballerine + Workflow Engine con AI integration",
-      risk: "Alto - Depende de AI tools para workflow optimization",
-      blockedBy: ["DevSecOps", "AI-First Development"],
+      dependencies: ["DevSecOps Foundation", "AI Development Environment", "AI First PRD Foundation"],
+      description: "Ballerine + Workflow Engine con AI integration y PRD specs",
+      risk: "Alto - Depende de AI tools y PRD specifications",
+      blockedBy: ["DevSecOps", "AI-First Development", "AI First PRD Creation"],
       blocks: []
     }
   ]
@@ -217,13 +256,13 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
   ]
 
   const monthlyMilestones = [
-    { month: "Mes 1", deliverables: 4, completed: 0, critical: 2 },
-    { month: "Mes 2", deliverables: 6, completed: 0, critical: 3 },
-    { month: "Mes 3", deliverables: 5, completed: 0, critical: 2 },
-    { month: "Mes 4", deliverables: 7, completed: 0, critical: 1 },
-    { month: "Mes 5", deliverables: 6, completed: 0, critical: 1 },
-    { month: "Mes 6", deliverables: 4, completed: 0, critical: 1 },
-    { month: "Mes 7+", deliverables: 3, completed: 0, critical: 0 }
+    { month: "Mes 1", deliverables: 5, completed: 0, critical: 3 },
+    { month: "Mes 2", deliverables: 7, completed: 0, critical: 3 },
+    { month: "Mes 3", deliverables: 6, completed: 0, critical: 2 },
+    { month: "Mes 4", deliverables: 8, completed: 0, critical: 1 },
+    { month: "Mes 5", deliverables: 7, completed: 0, critical: 1 },
+    { month: "Mes 6", deliverables: 5, completed: 0, critical: 1 },
+    { month: "Mes 7+", deliverables: 4, completed: 0, critical: 0 }
   ]
 
   return (
@@ -238,10 +277,10 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
           Implementation Roadmap • Detailed Phases
         </Badge>
         <h2 className="text-3xl font-bold text-gray-900 mb-4">
-          Desarrollo Paralelo: 4 Streams Especializados
+          Desarrollo Paralelo: 5 Streams Especializados con AI-First PRD
         </h2>
         <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-          Implementación concurrente con equipos especializados para AI-First Development, 
+          Implementación concurrente con equipos especializados para AI First PRD Creation, AI-First Development, 
           Apache Superset, Ballerine Platform y DevSecOps, maximizando eficiencia y minimizando dependencias críticas
         </p>
       </motion.div>
@@ -257,8 +296,9 @@ export const Slide43ImplementationRoadmapPhases: React.FC = () => {
           <div>
             <h3 className="font-semibold text-blue-900 mb-2">Timeline Paralelo Ejecutivo</h3>
             <p className="text-blue-800">
-              <strong>4 streams concurrentes</strong> • <strong>6-8 meses</strong> total • <strong>45+ deliverables especializados</strong> • 
-              <strong>40% reducción tiempo</strong> vs desarrollo secuencial • <strong>300-500% ROI</strong> esperado
+              <strong>5 streams concurrentes</strong> • <strong>6-8 meses</strong> total • <strong>50+ deliverables especializados</strong> • 
+              <strong>40% reducción tiempo</strong> vs desarrollo secuencial • <strong>300-500% ROI</strong> esperado • 
+              <strong>AI-First PRD</strong> como foundation stream
             </p>
           </div>
         </div>

@@ -387,7 +387,7 @@ export const Slide18SecurityAIEvaluation: React.FC = () => {
               <li>• Auditoría de seguridad completa</li>
               <li>• Implementación Ory Stack (Kratos, Hydra, Oathkeeper)</li>
               <li>• RBAC completo con Cerbos</li>
-              <li>• Análisis estático de código (SonarQube)</li>
+              <li>• Análisis estático de código (SAST tools)</li>
             </ul>
           </div>
           <div>

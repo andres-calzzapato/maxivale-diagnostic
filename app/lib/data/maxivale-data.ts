@@ -441,7 +441,7 @@ export const maxivaleData = {
       },
       proposed: {
         frontend: ["Landing Page - Next.js 15 + PWA + SEO optimizado", "Backoffice Unificado - React 19 + TypeScript + Material-UI v6 + Turborepo", "App Mayoristas - React Native + Expo + TypeScript", "App Cobranza - React Native + Expo + TypeScript", "Portal de Clientes - React + PWA + Responsive Design", "Dashboard Ejecutivo - React + Apache Superset + D3.js + Chart.js"],
-        backend: ["API Gateway - Ory Oathkeeper + Cosmo GraphQL Federation", "Microservicios - Bun + TypeScript (runtime moderno)", "GraphQL API - Cosmo GraphQL + Apollo Server + Federation", "Bases de Datos - MariaDB + DragonflyDB + Supabase + Apache Superset", "Infraestructura - Google Kubernetes Engine (GKE) + Kubernetes 1.33 + Pulumi", "CI/CD - GitHub Actions + Flux CD + Kustomize + Helm + GitOps"]
+        backend: ["API Gateway - Ory Oathkeeper + Cosmo GraphQL Federation", "Microservicios - Bun + TypeScript (runtime moderno)", "GraphQL API - Cosmo GraphQL + Apollo Server + Federation", "Bases de Datos - MariaDB + DragonflyDB + Supabase", "Analytics - Apache Superset + Redis", "Infraestructura - Google Kubernetes Engine (GKE) + Kubernetes 1.33 + Pulumi", "CI/CD - GitHub Actions + Flux CD + Kustomize + Helm + GitOps"]
       }
     },
     
@@ -1615,7 +1615,7 @@ export const maxivaleData = {
         target: 4, 
         gap: "CI/CD automatizado",
         evidence: "Docker Swarm básico, sin automatización",
-        recommendations: "Implementar GitHub Actions + ArgoCD"
+        recommendations: "Implementar GitHub Actions + GitOps"
       },
       "Testing Automatizado": { 
         current: 1, 
@@ -1652,7 +1652,7 @@ export const maxivaleData = {
         target: 4, 
         gap: "SAST implementation",
         evidence: "Sin análisis estático, sin SAST",
-        recommendations: "Implementar SonarQube, CodeQL"
+        recommendations: "Implementar análisis estático, CodeQL"
       },
       "Seguridad en APIs": { 
         current: 2, 
