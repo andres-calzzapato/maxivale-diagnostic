@@ -23,7 +23,6 @@ export const Slide37OKRsByRoleDetailed = () => {
     crco: Shield,
     cto: Cpu,
     coo: Building2,
-    cfo: TrendingUp,
     ciso: Shield
   }
 

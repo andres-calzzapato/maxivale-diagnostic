@@ -5,17 +5,21 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { KPIOKRTooltip } from '@/components/ui/kpi-okr-tooltip'
 import { Progress } from '@/components/ui/progress'
 import { motion } from 'framer-motion'
-import { ArrowRight, BarChart3, Shield, Target, TrendingUp, Users, Zap } from 'lucide-react'
+import { ArrowRight, BarChart3, Shield, Target, Users, Zap } from 'lucide-react'
 
 const executiveOkrs = [
   {
-    role: 'CEO – Director General',
-    objective: 'Liderar la transformación digital de MaxiVale hacia el liderazgo en microcréditos fintech',
+    role: 'CEO/CFO – Director General y Finanzas',
+    objective: 'Liderar la transformación digital de MaxiVale hacia el liderazgo en microcréditos fintech con excelencia operativa, compliance total y crecimiento rentable',
     keyResults: [
       { kr: 'ROE >15% y crecimiento de ingresos >30% anual con expansión a 2 países LATAM', target: '>15%', current: 12, color: 'bg-blue-500', kpis: ['ROE'] },
       { kr: 'Disponibilidad del sistema >99.9% y 0 incidentes de seguridad críticos', target: '>99.9%', current: 85, color: 'bg-green-500', kpis: ['Disponibilidad del Sistema'] },
       { kr: '100% compliance en todas auditorías (CNBV, UIF, GDPR) con $0 MXN en multas', target: '100%', current: 70, color: 'bg-purple-500', kpis: ['CNBV', 'UIF'] },
-      { kr: 'AI-First strategy con >95% accuracy en modelos ML y >80% automatización', target: '>95%', current: 45, color: 'bg-orange-500', kpis: ['AI-First'] }
+      { kr: 'AI-First strategy con >95% accuracy en modelos ML y >80% automatización', target: '>95%', current: 45, color: 'bg-orange-500', kpis: ['AI-First'] },
+      { kr: 'Ratio liquidez >1.5 y EBITDA >$10M con margen operativo >25%', target: '>1.5', current: 80, color: 'bg-green-500' },
+      { kr: 'CAC <$500, LTV >$3K y ratio LTV/CAC >6:1', target: '<$500', current: 65, color: 'bg-blue-500' },
+      { kr: 'Tasa conversión >15% con >70% canal digital y ticket promedio >$800', target: '>15%', current: 45, color: 'bg-orange-500' },
+      { kr: 'Cierre contable <10 días con >60% eficiencia financiera', target: '<10 días', current: 70, color: 'bg-purple-500' }
     ],
     icon: Target,
     bgColor: 'bg-blue-50',
@@ -47,19 +51,7 @@ const executiveOkrs = [
     bgColor: 'bg-green-50',
     borderColor: 'border-green-200'
   },
-  {
-    role: 'CFO/CGO – Finanzas, Growth y Estrategia Comercial',
-    objective: 'Escalar crecimiento rentable con FinOps optimizado y estrategia comercial AI-driven',
-    keyResults: [
-      { kr: 'Ratio liquidez >1.5 y EBITDA >$180M MXN con margen operativo >25%', target: '>1.5', current: 80, color: 'bg-green-500' },
-      { kr: 'CAC <$9,000 MXN, LTV >$54K MXN y ratio LTV/CAC >6:1', target: '<$9,000 MXN', current: 65, color: 'bg-blue-500' },
-      { kr: 'Tasa conversión >15% con >70% canal digital y ticket promedio >$14,400 MXN', target: '>15%', current: 45, color: 'bg-orange-500' },
-      { kr: 'Cierre contable <10 días con >60% eficiencia financiera', target: '<10 días', current: 70, color: 'bg-purple-500' }
-    ],
-    icon: TrendingUp,
-    bgColor: 'bg-orange-50',
-    borderColor: 'border-orange-200'
-  },
+  // CFO/CGO funciones ahora integradas en CEO/CFO (Teodoro Salazar)
   {
     role: 'CISO – Chief Information Security Officer',
     objective: 'Implementar arquitectura Zero Trust con monitoreo AI 24/7 y compliance de seguridad',

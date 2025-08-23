@@ -37,10 +37,10 @@ const functionalTeams = [
       },
       {
         name: 'Producto & UX',
-        lead: 'Edna',
+        lead: 'Salvador Carrillo',
         roles: [
           { title: 'Product Manager', person: 'Salvador Carrillo', status: 'Asignado' },
-          { title: 'Diseñador UX/UI', person: 'AI Design Ops', status: 'Asignado' },
+          { title: 'Diseñador UX/UI', person: 'Edna', status: 'Asignado' },
           { title: 'Product Analytics Specialist', person: 'Customer journey, retention AI', status: 'Pendiente' }
         ],
         icon: Users,
@@ -100,11 +100,11 @@ const functionalTeams = [
     ]
   },
   {
-    area: 'Finanzas y Crecimiento (CFO/CGO)',
+    area: 'Finanzas y Crecimiento (CEO/CFO)',
     teams: [
       {
         name: 'Finanzas & Administración',
-        lead: 'Carolina',
+        lead: 'Carolina (Apoyo Administrativo)',
         roles: [
           { title: 'Contador General / FP&A Manager', person: 'Asignado', status: 'Asignado' },
           { title: 'Analista de Tesorería', person: 'Cashflow, pagos automáticos', status: 'Asignado' },

@@ -3,23 +3,28 @@
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { motion } from 'framer-motion'
-import { Crown, DollarSign, Shield, Users, Zap } from 'lucide-react'
+import { Crown, Shield, Users, Zap } from 'lucide-react'
 
 const cLevelStructure = {
   strategic: {
     title: 'Nivel 1 - Dirección Estratégica',
     roles: [
       {
-        position: 'CEO – Director General',
+        position: 'CEO/CFO – Director General y Finanzas',
         name: 'Teodoro Salazar',
         responsibilities: [
           'Visión y estrategia global',
           'Stakeholders e inversionistas', 
           'Cultura AI-First',
-          'Expansión geográfica LATAM'
+          'Expansión geográfica LATAM',
+          'Eje financiero + crecimiento',
+          'FinOps + monetización eficiente',
+          'Supervisión auditoría interna',
+          'Ventas, marketing, alianzas'
         ],
         icon: Crown,
-        color: 'bg-purple-50 border-purple-200'
+        color: 'bg-purple-50 border-purple-200',
+        reportingLines: ['Finanzas & Administración', 'Recursos Humanos & Cultura', 'Growth Marketing & Alianzas']
       },
       {
         position: 'Chief of Staff (COS) - Gerente General',
@@ -77,19 +82,8 @@ const cLevelStructure = {
         color: 'bg-green-50 border-green-200',
         reportingLines: ['Originación & Crédito Inteligente', 'Cobranza Inteligente', 'Customer Success & Atención']
       },
-      {
-        position: 'CFO/CGO – Finanzas, Growth y Estrategia Comercial',
-        name: 'Carolina',
-        responsibilities: [
-          'Eje financiero + crecimiento',
-          'FinOps + monetización eficiente',
-          'Supervisión auditoría interna',
-          'Ventas, marketing, alianzas'
-        ],
-        icon: DollarSign,
-        color: 'bg-orange-50 border-orange-200',
-        reportingLines: ['Finanzas & Administración', 'Recursos Humanos & Cultura', 'Growth Marketing & Alianzas']
-      },
+      // CFO funciones ahora integradas en CEO/CFO (Teodoro Salazar)
+      // Carolina mantiene rol de apoyo administrativo
       {
         position: 'CISO – Chief Information Security Officer',
         name: 'Guiber',
@@ -274,7 +268,7 @@ export default function Slide40CLevelStructure() {
                   </p>
                 </div>
                 <div className="bg-white p-4 rounded-lg">
-                  <h4 className="font-bold text-green-800 mb-2">COO ↔ CFO/CGO</h4>
+                  <h4 className="font-bold text-green-800 mb-2">COO ↔ CEO/CFO</h4>
                   <p className="text-sm text-green-700">
                     Coordinación operaciones-finanzas para SLA, eficiencia y crecimiento rentable
                   </p>
@@ -314,9 +308,9 @@ export default function Slide40CLevelStructure() {
                   </p>
                 </div>
                 <div className="bg-white p-4 rounded-lg">
-                  <h4 className="font-bold text-orange-800 mb-2">CFO/CGO</h4>
+                  <h4 className="font-bold text-orange-800 mb-2">CEO/CFO</h4>
                   <p className="text-sm text-orange-700">
-                    FinOps AI, forecasting automático y growth intelligence
+                    Dashboards ejecutivos AI + FinOps AI, forecasting automático y growth intelligence
                   </p>
                 </div>
               </div>

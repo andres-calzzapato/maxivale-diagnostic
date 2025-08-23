@@ -16,12 +16,11 @@ export const maxivaleData = {
       director: "Teodoro Salazar",
       generalManager: "Ernesto Ramos",
       proposedStructure: {
-        ceo: "Teodoro Salazar",
+        ceo: "Teodoro Salazar", // CEO/CFO consolidado
         cos: "Ernesto Ramos", 
         crco: "Heraclio y Kimberly",
         cto: "Andrés",
         coo: "Sergio Valenzuela",
-        cfo: "Carolina",
         ciso: "Guiber"
       }
     }
@@ -101,7 +100,7 @@ export const maxivaleData = {
       "Francisco": { role: "Gerencia Cobranza", level: "Competente", score: "4/5", responsibilities: "Estrategias de cobranza" },
       "Sergio Valenzuela": { role: "Gerencia Operación", level: "Básico", score: "2/5", responsibilities: "Operaciones y procesos", status: "Requiere fortalecimiento" },
       "Kimberly": { role: "PLB/EBR", level: "Excelente", score: "5/5", responsibilities: "Compliance y prevención de lavado", status: "Fortaleza clave" },
-      "Carolina": { role: "Administración/Finanzas", level: "Competente", score: "4/5", responsibilities: "Gestión financiera y administrativa" },
+      "Carolina": { role: "Administración", level: "Competente", score: "4/5", responsibilities: "Gestión administrativa y apoyo operativo" },
       "Jorge": { role: "Auditoría", level: "Bueno", score: "4/5", responsibilities: "Control interno y auditoría", status: "Fortaleza sólida" }
     }
   },
@@ -679,10 +678,10 @@ export const maxivaleData = {
     },
     
     categoriesBreakdown: {
-      "Financieros": { count: 15, responsible: "CFO/CGO", frequency: "Mensual/Trimestral" },
+      "Financieros": { count: 15, responsible: "CEO/CFO", frequency: "Mensual/Trimestral" },
       "Riesgo": { count: 12, responsible: "CRCO", frequency: "Tiempo Real/Diario" },
       "Operativos": { count: 15, responsible: "COO", frequency: "Tiempo Real/Diario" },
-      "Comerciales": { count: 12, responsible: "CFO/CGO", frequency: "Semanal/Mensual" },
+      "Comerciales": { count: 12, responsible: "CEO/CFO", frequency: "Semanal/Mensual" },
       "Tecnología": { count: 18, responsible: "CTO/CPO", frequency: "Tiempo Real/Diario" },
       "Cumplimiento": { count: 16, responsible: "CRCO", frequency: "Diario/Mensual" },
       "Cliente": { count: 14, responsible: "COO", frequency: "Tiempo Real/Semanal" },
@@ -1011,7 +1010,7 @@ export const maxivaleData = {
     categoriesDetail: {
       financieros: {
         count: 15,
-        responsible: "CFO/CGO",
+        responsible: "CEO/CFO",
         frequency: "Mensual/Trimestral",
         examples: ["ROE >15%", "ROI >20%", "Índice de Capitalización >12%", "Ratio de Liquidez >1.5", "Margen de Interés Neto >8%"]
       },
@@ -1029,7 +1028,7 @@ export const maxivaleData = {
       },
       comerciales: {
         count: 12,
-        responsible: "CFO/CGO",
+        responsible: "CEO/CFO",
         frequency: "Semanal/Mensual",
         examples: ["Tasa de Conversión >15%", "CAC <$500", "LTV/CAC >6:1", "Penetración de Mercado >5%", "Cross-selling >20%"]
       },
@@ -1151,15 +1150,19 @@ export const maxivaleData = {
       title: "Nivel 1: Dirección Estratégica",
       roles: {
         ceo: {
-          name: "CEO – Director General (Teodoro Salazar)",
-          objetivo: "Liderar la transformación digital de MaxiVale hacia el liderazgo en microcréditos fintech con excelencia operativa y compliance total",
+          name: "CEO/CFO – Director General y Finanzas (Teodoro Salazar)",
+          objetivo: "Liderar la transformación digital de MaxiVale hacia el liderazgo en microcréditos fintech con excelencia operativa, compliance total y crecimiento rentable",
           keyResults: [
             "Alcanzar ROE >15% y crecimiento de ingresos >30% anual con expansión a 2 países LATAM",
             "Mantener disponibilidad del sistema >99.9% y 0 incidentes de seguridad críticos",
             "Lograr 100% compliance en todas auditorías (CNBV, UIF, GDPR) con $0 en multas",
-            "Implementar AI-First strategy con >95% accuracy en modelos ML y >80% automatización de procesos"
+            "Implementar AI-First strategy con >95% accuracy en modelos ML y >80% automatización de procesos",
+            "Mantener ratio liquidez >1.5 y EBITDA >$10M con margen operativo >25%",
+            "Lograr CAC <$500, LTV >$3K y ratio LTV/CAC >6:1",
+            "Alcanzar >15% tasa conversión con >70% canal digital y ticket promedio >$800",
+            "Completar cierre contable <10 días con >60% eficiencia financiera"
           ],
-          kpis: ["ROE >15%", "Disponibilidad Sistema >99.9%", "0 incidentes críticos de seguridad", "AI Model Accuracy >95%"]
+          kpis: ["ROE >15%", "Disponibilidad Sistema >99.9%", "0 incidentes críticos de seguridad", "AI Model Accuracy >95%", "CAC <$500", "LTV/CAC >6:1", "Conversión >15%", "Margen Operativo >25%"]
         },
         cos: {
           name: "Chief of Staff (COS) - Gerente General (Ernesto Ramos)",
@@ -1229,17 +1232,8 @@ export const maxivaleData = {
           ],
           kpis: ["SLA >98%", "Procesamiento <24h", "Customer Health Score >80%", "Calidad datos >95%"]
         },
-        cfo: {
-          name: "CFO/CGO – Finanzas, Growth y Estrategia Comercial (Carolina)",
-          objetivo: "Escalar crecimiento rentable con FinOps optimizado y estrategia comercial AI-driven",
-          keyResults: [
-            "Mantener ratio liquidez >1.5 y EBITDA >$10M con margen operativo >25%",
-            "Lograr CAC <$500, LTV >$3K y ratio LTV/CAC >6:1",
-            "Alcanzar >15% tasa conversión con >70% canal digital y ticket promedio >$800",
-            "Completar cierre contable <10 días con >60% eficiencia financiera"
-          ],
-          kpis: ["CAC <$500", "LTV/CAC >6:1", "ROE >15%", "Conversión >15%"]
-        },
+        // CFO responsabilidades ahora están integradas en CEO/CFO (Teodoro Salazar) 
+        // Carolina mantiene rol de apoyo administrativo
         ciso: {
           name: "CISO – Chief Information Security Officer (Guiber)",
           objetivo: "Implementar arquitectura Zero Trust con monitoreo AI 24/7 y compliance de seguridad",
@@ -1288,8 +1282,8 @@ export const maxivaleData = {
       title: "Nivel 1 – Dirección Estratégica",
       roles: {
         ceo: {
-          name: "CEO – Director General (Teodoro Salazar)",
-          responsibilities: "Visión, estrategia global, stakeholders e inversionistas, cultura AI-First, crecimiento sostenible, expansión geográfica"
+          name: "CEO/CFO – Director General y Finanzas (Teodoro Salazar)",
+          responsibilities: "Visión, estrategia global, stakeholders e inversionistas, cultura AI-First, crecimiento sostenible, expansión geográfica, eje financiero + crecimiento (ventas, marketing, alianzas), FinOps + monetización eficiente con ROI medible"
         },
         cos: {
           name: "Chief of Staff (COS) - Gerente General (Ernesto Ramos)", 
@@ -1313,10 +1307,8 @@ export const maxivaleData = {
           name: "COO – Operaciones & Experiencia del Cliente (Sergio Valenzuela)",
           responsibilities: "Orquestador de operaciones: créditos, cobranza inteligente, soporte, SLA operativos y eficiencia con IA, Customer 360 con IA predictiva"
         },
-        cfo: {
-          name: "CFO/CGO – Finanzas, Growth y Estrategia Comercial (Carolina)",
-          responsibilities: "Eje financiero + crecimiento (ventas, marketing, alianzas), FinOps + monetización eficiente con ROI medible"
-        },
+        // CFO responsabilidades ahora están integradas en CEO/CFO (Teodoro Salazar)
+        // Carolina mantiene rol administrativo de apoyo
         ciso: {
           name: "CISO – Chief Information Security Officer (Guiber)",
           responsibilities: "Ciberseguridad Zero Trust con AI monitoring, gestión de riesgos de terceros y continuidad de negocio"
@@ -1349,10 +1341,10 @@ export const maxivaleData = {
               ]
             },
             {
-              name: "Jefatura de Producto & UX (Edna)",
+              name: "Jefatura de Producto & UX (Salvador Carrillo)",
               team: [
-                "Product Manager (con copiloto AI para métricas conversión/usabilidad)",
-                "Diseñador UX/UI (con AI Design Ops)",
+                "Product Manager: Salvador Carrillo (con copiloto AI para métricas conversión/usabilidad)",
+                "Diseñador UX/UI: Edna (con AI Design Ops)",
                 "Product Analytics Specialist - Customer journey, retention AI"
               ]
             },
@@ -1401,7 +1393,7 @@ export const maxivaleData = {
           ]
         },
         finanzas: {
-          lead: "CFO/CGO",
+          lead: "CEO/CFO",
           title: "Finanzas y Crecimiento",
           jefaturas: [
             {

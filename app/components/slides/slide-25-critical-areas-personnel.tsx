@@ -181,9 +181,9 @@ export const Slide25CriticalAreasPersonnel: React.FC = () => {
           <div>
             <h3 className="font-semibold text-red-900 mb-2">Crisis de Liderazgo Técnico</h3>
             <p className="text-red-800">
-              <strong>Sin CTO/CPO, CISO asignado (Guiber), Product Owner asignado (Salvador)</strong> - MaxiVale ha mejorado 
-              su estructura de liderazgo técnico con la asignación del Product Owner y la designación de Guiber Acosta como 
-              responsable de infraestructura y seguridad. Aún se requiere CTO/CPO para completar la transformación AI-First.
+              <strong>CEO/CFO consolidado en Teodoro Salazar, CISO asignado (Guiber), Product Owner asignado (Salvador)</strong> - MaxiVale ha 
+              consolidado las funciones de CEO y CFO bajo Teodoro Salazar para optimizar la toma de decisiones estratégicas y financieras. 
+              Carolina mantiene rol de apoyo administrativo. Aún se requiere CTO/CPO para completar la transformación AI-First.
             </p>
           </div>
         </div>

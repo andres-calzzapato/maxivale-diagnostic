@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Progress } from '@/components/ui/progress'
 import { maxivaleData } from '@/lib/data/maxivale-data'
 import { motion } from 'framer-motion'
-import { AlertTriangle, CheckCircle, Crown, DollarSign, Eye, Shield, Target, TrendingUp, Users, Zap } from 'lucide-react'
+import { AlertTriangle, CheckCircle, Crown, Eye, Shield, Target, TrendingUp, Users, Zap } from 'lucide-react'
 import React from 'react'
 
 const fadeInUp = {
@@ -27,16 +27,19 @@ export const Slide34KPIsByResponsibility: React.FC = () => {
 
   const executiveResponsibilities = [
     {
-      role: "CEO",
-      name: "Director General",
-      totalKPIs: 10,
-      categories: ["ESG"],
-      primaryFocus: "Sostenibilidad y gobierno corporativo",
+      role: "CEO/CFO",
+      name: "Director General y Finanzas",
+      totalKPIs: 37, // 10 CEO + 27 CFO
+      categories: ["ESG", "Financieros", "Comerciales"],
+      primaryFocus: "Sostenibilidad, gobierno corporativo y crecimiento rentable",
       criticalKPIs: [
         "Diversidad Liderazgo >40%",
         "Governance Score >85%", 
-        "Impacto Social Positivo",
-        "Ethical AI Score >90%"
+        "ROE >15%",
+        "CAC <$500",
+        "LTV/CAC >6:1",
+        "Conversión >15%",
+        "Margen de Interés Neto >8%"
       ],
       okr: okrsSystem.nivel1.roles.ceo.okr,
       realTimeKPIs: okrsSystem.nivel1.roles.ceo.kpis,
@@ -101,33 +104,14 @@ export const Slide34KPIsByResponsibility: React.FC = () => {
       color: "from-green-500 to-blue-600",
       urgency: "Alto"
     },
-    {
-      role: "CFO/CGO",
-      name: "Chief Financial & Growth Officer",
-      totalKPIs: 27,
-      categories: ["Financieros", "Comerciales"],
-      primaryFocus: "Rentabilidad y crecimiento sostenible",
-      criticalKPIs: [
-        "ROE >15%",
-        "CAC <$500",
-        "LTV/CAC >6:1",
-        "Conversión >15%",
-        "Margen de Interés Neto >8%"
-      ],
-      okr: okrsSystem.nivel2.roles.cfo.okr,
-      realTimeKPIs: okrsSystem.nivel2.roles.cfo.kpis,
-      icon: DollarSign,
-      color: "from-orange-500 to-red-600",
-      urgency: "Alto"
-    }
+    // CFO/CGO funciones ahora integradas en CEO/CFO (Teodoro Salazar)
   ]
 
   const responsibilityMatrix = [
-    { executive: "CRCO", kpis: 28, percentage: 25, description: "Riesgo + Cumplimiento", priority: "Crítico" },
+    { executive: "CEO/CFO", kpis: 37, percentage: 33, description: "ESG + Financieros + Comerciales", priority: "Estratégico" },
     { executive: "COO", kpis: 29, percentage: 26, description: "Operativos + Cliente", priority: "Alto" },
-    { executive: "CFO/CGO", kpis: 27, percentage: 24, description: "Financieros + Comerciales", priority: "Alto" },
-    { executive: "CTO/CPO", kpis: 18, percentage: 16, description: "Tecnología", priority: "Crítico" },
-    { executive: "CEO", kpis: 10, percentage: 9, description: "ESG", priority: "Estratégico" }
+    { executive: "CRCO", kpis: 28, percentage: 25, description: "Riesgo + Cumplimiento", priority: "Crítico" },
+    { executive: "CTO/CPO", kpis: 18, percentage: 16, description: "Tecnología", priority: "Crítico" }
   ]
 
   const realTimeDashboard = [
