@@ -2,8 +2,9 @@
 
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { maxivaleData } from '@/lib/data/maxivale-data'
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle, Clock, Crown, Rocket, Target, Users, Zap } from 'lucide-react'
+import { ArrowRight, CheckCircle, Clock, Crown, GitBranch, Rocket, Target, Users, Zap } from 'lucide-react'
 import React from 'react'
 
 const fadeInUp = {
@@ -13,55 +14,55 @@ const fadeInUp = {
 }
 
 export const Slide42ImplementationRoadmap: React.FC = () => {
-  // 5 Streams Paralelos de Implementación (incluyendo PRD)
+  // 5 Fases Paralelas de Implementación - Timeline 4 Meses
   const parallelStreams = [
     {
       stream: "AI First PRD Creation",
       color: "bg-amber-500",
       focus: "Product Requirements Documentation",
       tools: ["Perplexity", "Cursor", "GitHub", "Mermaid", "Plane"],
-      duration: "2 meses",
+      duration: "1.5 meses",
       priority: "Crítico"
     },
     {
       stream: "AI-First Development",
       color: "bg-purple-500",
-      focus: "Herramientas integradas",
-      tools: ["AI Cursor", "Task Master AI", "MCP", "Plane"],
-      duration: "6 meses",
+      focus: "Herramientas integradas + Tempo collaboration",
+      tools: ["Cursor IDE", "Task Master AI", "MCP", "Tempo", "Plane"],
+      duration: "4 meses",
       priority: "Crítico"
     },
     {
-      stream: "Analytics & BI",
+      stream: "Analytics & BI Platform",
       color: "bg-blue-500", 
       focus: "Apache Superset",
-      tools: ["Superset", "MariaDB", "Redis", "GraphQL"],
-      duration: "4 meses",
+      tools: ["Superset", "MariaDB", "Redis", "GraphQL", "DragonflyDB"],
+      duration: "3 meses",
       priority: "Alto"
     },
     {
-      stream: "Risk Management",
+      stream: "Risk Management Platform",
       color: "bg-green-500",
       focus: "Ballerine Platform",
       tools: ["Ballerine", "Workflow Engine", "KYC APIs", "Compliance"],
-      duration: "5 meses",
+      duration: "3.5 meses",
       priority: "Alto"
     },
     {
-      stream: "DevSecOps",
+      stream: "DevSecOps Infrastructure",
       color: "bg-red-500",
       focus: "Seguridad & CI/CD",
       tools: ["Kubernetes", "Ory Stack", "Pulumi IaC", "GitOps"],
-      duration: "8 meses",
+      duration: "4 meses",
       priority: "Crítico"
     }
   ]
 
   const timeline = [
-    { month: "M1-2", phase: "Fundación & Setup", color: "bg-red-500", focus: "Infrastructure & Security" },
-    { month: "M3-4", phase: "Desarrollo Paralelo", color: "bg-orange-500", focus: "5 Streams concurrentes" },
-    { month: "M5-6", phase: "Integración", color: "bg-blue-500", focus: "Convergencia de streams" },
-    { month: "M7-8", phase: "Optimización", color: "bg-green-500", focus: "Performance & Scale" }
+    { month: "M1", phase: "Kickoff & Setup", color: "bg-red-500", focus: "Foundation & 5 Fases Launch" },
+    { month: "M2", phase: "Desarrollo Paralelo", color: "bg-orange-500", focus: "5 Fases concurrentes" },
+    { month: "M3", phase: "Integración", color: "bg-blue-500", focus: "Convergencia de fases" },
+    { month: "M4", phase: "Optimización & Deploy", color: "bg-green-500", focus: "Production Ready" }
   ]
 
   const successMetrics = [
@@ -69,31 +70,31 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
       metric: "AI-First PRD Creation",
       current: "Manual documentation",
       target: "AI-assisted PRD with Perplexity/Cursor",
-      timeline: "2 meses"
+      timeline: "1.5 meses"
     },
     {
       metric: "AI Development Acceleration",
       current: "Manual coding",
-      target: "AI-assisted 5x faster",
-      timeline: "6 meses"
+      target: "AI-assisted 5x faster with Tempo collaboration",
+      timeline: "4 meses"
     },
     {
       metric: "Analytics Time-to-Insight",
       current: "Manual reports",
       target: "Real-time Superset dashboards",
-      timeline: "4 meses"
+      timeline: "3 meses"
     },
     {
       metric: "Risk Processing",
       current: "24h manual KYC",
       target: "4h automated Ballerine",
-      timeline: "5 meses"
+      timeline: "3.5 meses"
     },
     {
-      metric: "Deployment Frequency",
+      metric: "DevSecOps Infrastructure",
       current: "Weekly releases",
-      target: "Daily GitOps deployments",
-      timeline: "3 meses"
+      target: "Daily GitOps + Zero Trust Security",
+      timeline: "4 meses"
     }
   ]
 
@@ -105,19 +106,20 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           Roadmap de Implementación
         </div>
         <h1 className="text-4xl font-bold text-gray-900 mb-4">
-          Implementación en 5 Streams Paralelos con AI-First PRD
+          Implementación en 5 Fases Paralelas - Máximo 4 Meses
         </h1>
         <p className="text-xl text-gray-600 max-w-4xl mx-auto">
-          Roadmap optimizado con <span className="font-semibold text-purple-600">desarrollo concurrente</span> en 5 líneas de trabajo: 
+          Roadmap optimizado con <span className="font-semibold text-purple-600">desarrollo concurrente</span> en 5 fases: 
           <span className="font-semibold text-amber-600"> AI First PRD Creation</span>,
-          <span className="font-semibold text-purple-600"> AI-First Tools</span>, 
-          <span className="font-semibold text-blue-600"> Apache Superset</span>, 
-          <span className="font-semibold text-green-600"> Ballerine Platform</span> y 
-          <span className="font-semibold text-red-600"> DevSecOps</span> para maximizar eficiencia y reducir time-to-market.
+          <span className="font-semibold text-purple-600"> AI-First Development</span>, 
+          <span className="font-semibold text-blue-600"> Analytics & BI Platform</span>, 
+          <span className="font-semibold text-green-600"> Risk Management Platform</span> y 
+          <span className="font-semibold text-red-600"> DevSecOps Infrastructure</span>. 
+          Implementación en máximo <span className="font-semibold text-indigo-600">4 meses</span> con fases ejecutándose en paralelo para maximizar eficiencia.
         </p>
       </motion.div>
 
-      {/* Cronograma Kickoff - Fase Inicial */}
+      {/* Kickoff Meeting - 1 Hora */}
       <motion.div 
         className="bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-8"
         {...fadeInUp}
@@ -127,49 +129,70 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           <div className="bg-green-500 rounded-xl p-3">
             <CheckCircle className="h-6 w-6 text-white" />
           </div>
-          <h2 className="text-2xl font-bold text-gray-900">Cronograma Kickoff - Preparación AI-First</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Kickoff Meeting - 1 Hora de Presentación</h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="bg-gradient-to-r from-blue-100 to-indigo-100 rounded-xl p-6 border border-blue-200 mb-6">
+          <div className="flex items-center gap-3 mb-4">
+            <div className="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">🎯</div>
+            <h3 className="text-xl font-semibold text-blue-900">Objetivo del Kickoff</h3>
+          </div>
+          <p className="text-blue-800 text-lg">
+            Presentar a todo el equipo de Maxivale la nueva forma de trabajar basada en 
+            <span className="font-semibold"> 5 fases en paralelo</span> y mostrar el 
+            <span className="font-semibold"> organigrama propuesto</span> para la transformación AI-First.
+          </p>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-white rounded-xl p-6 border border-green-200">
-            <div className="bg-red-50 p-4 rounded-lg border border-red-200 mb-4">
-              <div className="font-medium text-red-900 flex items-center gap-2 mb-2">
-                <span className="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
-                Día 1-3: Team Assembly
+            <div className="bg-amber-50 p-4 rounded-lg border border-amber-200 mb-4">
+              <div className="font-medium text-amber-900 flex items-center gap-2 mb-3">
+                <span className="bg-amber-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
+                Presentación 5 Fases Paralelas (30 min)
               </div>
-              <div className="text-sm text-red-800">Presentación estructura organizacional, roles C-Level, objetivos AI-First</div>
+              <ul className="text-sm text-amber-800 space-y-1">
+                <li>• <strong>AI First PRD Creation:</strong> Nueva metodología de documentación</li>
+                <li>• <strong>AI-First Development:</strong> Herramientas integradas (Cursor, Task Master AI, MCP)</li>
+                <li>• <strong>Analytics & BI Platform:</strong> Apache Superset para insights en tiempo real</li>
+                <li>• <strong>Risk Management Platform:</strong> Ballerine para automatización KYC/AML</li>
+                <li>• <strong>DevSecOps Infrastructure:</strong> Kubernetes, Ory Stack, GitOps</li>
+              </ul>
             </div>
           </div>
           
           <div className="bg-white rounded-xl p-6 border border-green-200">
-            <div className="bg-orange-50 p-4 rounded-lg border border-orange-200 mb-4">
-              <div className="font-medium text-orange-900 flex items-center gap-2 mb-2">
-                <span className="bg-orange-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
-                Día 4-7: Stack Training
+                          <div className="bg-blue-50 p-4 rounded-lg border border-blue-200 mb-4">
+                <div className="font-medium text-blue-900 flex items-center gap-2 mb-3">
+                  <span className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
+                  Organigrama Propuesto (30 min)
+                </div>
+                <ul className="text-sm text-blue-800 space-y-1">
+                  <li>• <strong>Nivel 1 - Dirección Estratégica:</strong> CEO/CFO (Teodoro), COS (Ernesto), CRCO (Heraclio y Kimberly)</li>
+                  <li>• <strong>Nivel 2 - C-Level Ejecutivo:</strong> CTO/CPO (Andrés), COO (Sergio), CISO (Guiber)</li>
+                  <li>• <strong>Nivel 3 - Jefaturas Funcionales:</strong> Desarrollo & Arquitectura (Antonio), Datos e IA, Producto & UX (Salvador), DevSecOps (Guiber)</li>
+                  <li>• <strong>Operaciones & Riesgo:</strong> Originación & Crédito (Cecilia), Cobranza Inteligente (Francisco), Customer Success (Marcela)</li>
+                  <li>• <strong>Finanzas & Crecimiento:</strong> Finanzas & Administración (Carolina), RRHH, Growth Marketing</li>
+                  <li>• <strong>Jurídica & Compliance:</strong> RegTech & Compliance, Legal & Data Governance, Risk Management</li>
+                </ul>
               </div>
-              <div className="text-sm text-orange-800">Capacitación intensiva en 5 streams: AI Development, Analytics, Risk, DevSecOps</div>
-            </div>
-          </div>
-          
-          <div className="bg-white rounded-xl p-6 border border-green-200">
-            <div className="bg-green-50 p-4 rounded-lg border border-green-200 mb-4">
-              <div className="font-medium text-green-900 flex items-center gap-2 mb-2">
-                <span className="bg-green-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">3</span>
-                Día 8-10: Environment Setup
-              </div>
-              <div className="text-sm text-green-800">Configuración completa de herramientas, workflows y inicio desarrollo paralelo</div>
-            </div>
           </div>
         </div>
         
         <div className="mt-6 bg-white rounded-xl p-6 border border-green-200">
           <h3 className="font-semibold text-green-700 mb-4 flex items-center gap-2">
             <Target className="h-5 w-5" />
-            Objetivo: Lanzamiento Coordenado 5 Streams
+            Resultado Esperado del Kickoff
           </h3>
-          <div className="text-center bg-green-100 p-4 rounded-lg border border-green-200">
-            <div className="text-lg font-semibold text-green-800 mb-2">✅ Ready to Start: 100% Team Alignment</div>
-            <div className="text-sm text-green-700">Kickoff de 10 días asegura sincronización perfecta para desarrollo paralelo exitoso</div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="bg-green-50 p-4 rounded-lg border border-green-200">
+              <div className="text-lg font-semibold text-green-800 mb-2">✅ 100% Alineación Estratégica</div>
+              <div className="text-sm text-green-700">Todo el equipo comprende la visión AI-First y su rol en las 5 fases</div>
+            </div>
+            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+              <div className="text-lg font-semibold text-blue-800 mb-2">🚀 Inicio Inmediato</div>
+              <div className="text-sm text-blue-700">Equipos listos para comenzar desarrollo paralelo en 4 meses</div>
+            </div>
           </div>
         </div>
       </motion.div>
@@ -201,10 +224,10 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
                 <Crown className="h-4 w-4" />
                 Nivel 1 - Dirección Estratégica
               </h4>
-              <ul className="text-sm text-purple-800 space-y-1">
-                <li>• <strong>CEO/CFO:</strong> Teodoro Salazar (Dirección General y Finanzas)</li>
-                <li>• <strong>COS:</strong> Ernesto Ramos - Gerente General (Coordinación Estratégica)</li>
-                <li>• <strong>CRCO:</strong> Heraclio & Kimberly (Compliance CNBV/UIF)</li>
+              <ul className="text-sm text-purple-800 space-y-2">
+                <li>• <strong>CEO/CFO:</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-purple-900">Teodoro Salazar</span> (Dirección General y Finanzas)</li>
+                <li>• <strong>COS:</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-purple-900">Ernesto Ramos</span> - Gerente General (Coordinación Estratégica)</li>
+                <li>• <strong>CRCO:</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-purple-900">Heraclio</span> & <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-purple-900">Kimberly</span> (Compliance CNBV/UIF)</li>
               </ul>
             </div>
 
@@ -215,9 +238,9 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
                 Nivel 2 - C-Level Ejecutivo
               </h4>
               <ul className="text-sm text-blue-800 space-y-1">
-                <li>• <strong>CTO/CPO:</strong> Andrés (AI-First Technology)</li>
+                <li>• <strong>CTO/CPO:</strong> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-blue-900">Andrés</span> (AI-First Technology) <span className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded ml-2">Nuevo Apoyo</span></li>
                 <li>• <strong>COO:</strong> Sergio Valenzuela (Operaciones AI)</li>
-                <li>• <strong>CISO:</strong> Guiber (Security Zero Trust)</li>
+                <li>• <strong>CISO:</strong> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-blue-900">Guiber</span> (Security Zero Trust) <span className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded ml-2">Nuevo Apoyo</span></li>
               </ul>
             </div>
           </div>
@@ -233,16 +256,16 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
               {/* Tecnología & Producto */}
               <div className="bg-green-50 p-4 rounded-lg border border-green-200">
                 <h5 className="font-medium text-green-900 mb-2">Tecnología & Producto (CTO/CPO)</h5>
-                <ul className="text-xs text-green-800 space-y-1">
-                  <li>• <strong>Desarrollo & Arquitectura:</strong> Antonio Zamudio</li>
-                  <li>&nbsp;&nbsp;- Tech Lead: Carlos Rios</li>
-                  <li>&nbsp;&nbsp;- Engineers: Carlos Rios, Alfredo Beltran, Francisco Armenta</li>
+                <ul className="text-sm text-green-800 space-y-2">
+                  <li>• <strong>Desarrollo & Arquitectura:</strong> <span className="bg-blue-200 px-2 py-1 rounded font-semibold text-green-900">Antonio Zamudio</span> - <span className="text-blue-700 font-medium">Líder Técnico Principal</span></li>
+                  <li>&nbsp;&nbsp;- Tech Lead: <span className="font-semibold">Carlos Rios</span></li>
+                  <li>&nbsp;&nbsp;- Engineers: <span className="font-semibold">Carlos Rios</span>, <span className="font-semibold">Alfredo Beltran</span>, <span className="font-semibold">Francisco Armenta</span></li>
                   <li>• <strong>Datos e IA (Core AI Hub):</strong> Pendiente</li>
                   <li>&nbsp;&nbsp;- Data Science Lead, ML Engineer, Data Engineer</li>
-                  <li>• <strong>Producto & UX:</strong> Salvador Carrillo</li>
-                  <li>&nbsp;&nbsp;- Product Manager: Salvador Carrillo</li>
-                  <li>&nbsp;&nbsp;- UX/UI Designer: Edna, Product Analytics Specialist</li>
-                  <li>• <strong>DevSecOps:</strong> Guiber Acosta</li>
+                  <li>• <strong>Producto & UX:</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-green-900">Salvador Carrillo</span></li>
+                  <li>&nbsp;&nbsp;- <span className="bg-purple-100 px-2 py-1 rounded font-bold text-purple-800">Product Manager:</span> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-purple-900">Salvador Carrillo</span> <span className="text-purple-700 font-medium">- Estrategia de Producto</span></li>
+                  <li>&nbsp;&nbsp;- UX/UI Designer: <span className="bg-pink-200 px-2 py-1 rounded font-semibold text-pink-900">Edna</span>, Product Analytics Specialist</li>
+                  <li>• <strong>DevSecOps:</strong> <span className="bg-red-200 px-2 py-1 rounded font-semibold text-green-900">Guiber Acosta</span></li>
                   <li>&nbsp;&nbsp;- DevOps Sr., CloudOps, Security Engineer</li>
                 </ul>
               </div>
@@ -250,25 +273,25 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
               {/* Operaciones & Riesgo */}
               <div className="bg-orange-50 p-4 rounded-lg border border-orange-200">
                 <h5 className="font-medium text-orange-900 mb-2">Operaciones & Riesgo (COO)</h5>
-                <ul className="text-xs text-orange-800 space-y-1">
-                  <li>• <strong>Originación & Crédito:</strong> Cecilia Bringas</li>
+                <ul className="text-sm text-orange-800 space-y-2">
+                  <li>• <strong>Originación & Crédito:</strong> <span className="bg-orange-200 px-2 py-1 rounded font-semibold text-orange-900">Cecilia Bringas</span></li>
                   <li>&nbsp;&nbsp;- Analista Crédito Sr/Jr, Fraud Prevention, KYC/AML</li>
-                  <li>• <strong>Cobranza Inteligente:</strong> Francisco</li>
+                  <li>• <strong>Cobranza Inteligente:</strong> <span className="bg-orange-200 px-2 py-1 rounded font-semibold text-orange-900">Francisco</span></li>
                   <li>&nbsp;&nbsp;- Estratega Cobranza, Automatización AI, Collections Analytics</li>
-                  <li>• <strong>Customer Success:</strong> Marcela</li>
-                  <li>&nbsp;&nbsp;- Soporte N2 (Jorge Plazola), Chatbot AI, Voice of Customer</li>
+                  <li>• <strong>Customer Success:</strong> <span className="bg-orange-200 px-2 py-1 rounded font-semibold text-orange-900">Marcela</span></li>
+                  <li>&nbsp;&nbsp;- Soporte N2 (<span className="font-semibold">Jorge Plazola</span>), Chatbot AI, Voice of Customer</li>
                 </ul>
               </div>
 
               {/* Finanzas y Crecimiento */}
               <div className="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
                 <h5 className="font-medium text-yellow-900 mb-2">Finanzas & Crecimiento (CEO/CFO)</h5>
-                <ul className="text-xs text-yellow-800 space-y-1">
-                  <li>• <strong>Finanzas & Administración:</strong> Carolina (Apoyo Administrativo)</li>
+                <ul className="text-sm text-yellow-800 space-y-2">
+                  <li>• <strong>Finanzas & Administración:</strong> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-yellow-900">Carolina</span> (Apoyo Administrativo)</li>
                   <li>&nbsp;&nbsp;- Contador General, Analista Tesorería, Internal Audit</li>
-                  <li>• <strong>Recursos Humanos:</strong> Pendiente</li>
+                  <li>• <strong>Recursos Humanos:</strong> <span className="bg-gray-200 px-2 py-1 rounded font-medium text-gray-700">Pendiente</span></li>
                   <li>&nbsp;&nbsp;- RRHH Generalista, People Analytics, Culture & Learning</li>
-                  <li>• <strong>Growth Marketing:</strong> Pendiente</li>
+                  <li>• <strong>Growth Marketing:</strong> <span className="bg-gray-200 px-2 py-1 rounded font-medium text-gray-700">Pendiente</span></li>
                   <li>&nbsp;&nbsp;- Digital Marketing, SEO/Content, Growth Hacker, Partnerships</li>
                 </ul>
               </div>
@@ -276,10 +299,10 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
               {/* Jurídica & Compliance */}
               <div className="bg-red-50 p-4 rounded-lg border border-red-200">
                 <h5 className="font-medium text-red-900 mb-2">Jurídica & Compliance (CRCO)</h5>
-                <ul className="text-xs text-red-800 space-y-1">
-                  <li>• <strong>RegTech & Compliance:</strong> Automation</li>
+                <ul className="text-sm text-red-800 space-y-2">
+                  <li>• <strong>RegTech & Compliance:</strong> <span className="bg-red-200 px-2 py-1 rounded font-medium text-red-900">Automation</span></li>
                   <li>&nbsp;&nbsp;- RegTech Specialist, AML/PLD Officer, KYC Operations</li>
-                  <li>• <strong>Legal & Data Governance:</strong> DPO</li>
+                  <li>• <strong>Legal & Data Governance:</strong> <span className="bg-red-200 px-2 py-1 rounded font-medium text-red-900">DPO</span></li>
                   <li>&nbsp;&nbsp;- Abogado Interno, Data Protection Officer, Legal Operations</li>
                   <li>• <strong>Risk Management:</strong> Credit & Operational</li>
                   <li>&nbsp;&nbsp;- Credit Risk Manager, Operational Risk, Model Risk Validator</li>
@@ -288,62 +311,132 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             </div>
           </div>
 
-          {/* Nivel 4 & Contrataciones Críticas */}
-          <div className="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-4">
+          {/* Nivel 4 - Soporte Expandido */}
+          <div className="mt-6">
             <div className="bg-gray-50 p-4 rounded-lg border border-gray-200">
               <h5 className="font-medium text-gray-900 mb-2 flex items-center gap-2">
                 <Zap className="h-4 w-4" />
                 Nivel 4 - Soporte Expandido
               </h5>
-              <ul className="text-xs text-gray-700 space-y-1">
-                <li>• Soporte Técnico & Operaciones (Marcela)</li>
+              <ul className="text-sm text-gray-700 space-y-2">
+                <li>• Soporte Técnico & Operaciones (<span className="bg-gray-200 px-2 py-1 rounded font-semibold text-gray-900">Marcela</span>)</li>
                 <li>• IT Helpdesk con IA diagnóstica</li>
                 <li>• BackOffice Operations (RPA + IA)</li>
                 <li>• Servicios Externos Estratégicos</li>
               </ul>
             </div>
+          </div>
+        </div>
 
-            <div className="bg-amber-50 p-4 rounded-lg border border-amber-200">
-              <h5 className="font-medium text-amber-900 mb-2 flex items-center gap-2">
-                <Target className="h-4 w-4" />
-                Contrataciones Críticas Pendientes
-              </h5>
-              <ul className="text-xs text-amber-800 space-y-1">
-                <li>• Data Scientist/ML Engineer (Core AI Hub)</li>
-                <li>• UX/UI Designer (aplicaciones financieras)</li>
-                <li>• Data Governance Specialist</li>
-                <li>• Risk Management Lead (Ballerine)</li>
-              </ul>
+        {/* Nuevos Integrantes Destacados */}
+        <div className="bg-gradient-to-r from-green-50 to-blue-50 rounded-xl p-6 border border-green-200 mb-6">
+          <h3 className="font-semibold text-green-700 mb-4 flex items-center gap-2">
+            <Users className="h-6 w-6" />
+            Nuevos Integrantes Clave - Apoyo al Equipo
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+            {/* Andrés - CTO/CPO */}
+            <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
+              <div className="bg-blue-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                A
+              </div>
+              <div className="bg-yellow-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-blue-900 text-lg">Andrés</div>
+              </div>
+              <div className="text-sm font-medium text-blue-700 mb-2">CTO/CPO</div>
+              <div className="text-xs text-gray-600">AI-First Technology</div>
+              <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Nuevo Apoyo al Equipo
+              </div>
+            </div>
+
+            {/* Guiber - CISO & DevSecOps */}
+            <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
+              <div className="bg-red-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                G
+              </div>
+              <div className="bg-yellow-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-red-900 text-lg">Guiber</div>
+              </div>
+              <div className="text-sm font-medium text-red-700 mb-2">CISO & DevSecOps</div>
+              <div className="text-xs text-gray-600">Security Zero Trust & CI/CD</div>
+              <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Nuevo Apoyo al Equipo
+              </div>
+            </div>
+
+            {/* Edna - UX/UI Designer */}
+            <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
+              <div className="bg-pink-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                E
+              </div>
+              <div className="bg-yellow-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-pink-900 text-lg">Edna</div>
+              </div>
+              <div className="text-sm font-medium text-pink-700 mb-2">UX/UI Designer</div>
+              <div className="text-xs text-gray-600">Diseño & Experiencia</div>
+              <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Nuevo Apoyo al Equipo
+              </div>
+            </div>
+
+            {/* Salvador - Product Manager */}
+            <div className="bg-white p-4 rounded-lg border border-purple-200 text-center">
+              <div className="bg-purple-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                S
+              </div>
+              <div className="bg-purple-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-purple-900 text-lg">Salvador</div>
+              </div>
+              <div className="text-sm font-medium text-purple-700 mb-2 bg-purple-100 px-2 py-1 rounded">Product Manager</div>
+              <div className="text-xs text-gray-600">Estrategia de Producto</div>
+              <div className="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Rol Destacado
+              </div>
+            </div>
+
+            {/* Antonio - Líder Técnico */}
+            <div className="bg-white p-4 rounded-lg border border-blue-200 text-center">
+              <div className="bg-green-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                A
+              </div>
+              <div className="bg-blue-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-green-900 text-lg">Antonio</div>
+              </div>
+              <div className="text-sm font-medium text-blue-700 mb-2 bg-blue-100 px-2 py-1 rounded">Líder Técnico Principal</div>
+              <div className="text-xs text-gray-600">Desarrollo & Arquitectura</div>
+              <div className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Rol Destacado
+              </div>
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
-                  {/* Plan de Capacitación AI-First - 5 Streams Especializados */}
-        <div className="bg-white rounded-xl p-6 border border-indigo-200">
+        {/* Plan de Capacitación AI-First - 5 Fases Especializadas */}
+        <div className="bg-white rounded-xl p-6 border border-indigo-200 mb-6">
           <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
             <Target className="h-5 w-5" />
-            Plan de Capacitación AI-First - 5 Streams Especializados
+            Plan de Capacitación AI-First - 5 Fases Especializadas
           </h3>
           <div className="mb-4 text-sm text-indigo-600 bg-indigo-50 p-3 rounded-lg border border-indigo-200 text-center">
-            🔄 <strong>Desarrollo en Paralelo:</strong> 5 streams especializados ejecutándose simultáneamente con equipos dedicados
+            🔄 <strong>Desarrollo en Paralelo:</strong> 5 fases especializadas ejecutándose simultáneamente con equipos dedicados
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
             {/* AI First PRD Creation */}
             <div className="bg-amber-50 p-4 rounded-lg border border-amber-200">
               <h4 className="font-medium text-amber-900 mb-3 flex items-center gap-2">
                 ⚡ AI First PRD Creation
-                <span className="text-xs bg-amber-200 text-amber-800 px-2 py-1 rounded">2M</span>
+                <span className="text-xs bg-amber-200 text-amber-800 px-2 py-1 rounded">1.5M</span>
               </h4>
-              <ul className="text-xs text-amber-800 space-y-1 mb-3">
+              <ul className="text-sm text-amber-800 space-y-1 mb-3">
                 <li>• <strong>Perplexity:</strong> Research & market analysis</li>
                 <li>• <strong>Cursor IDE:</strong> AI-assisted documentation</li>
                 <li>• <strong>GitHub:</strong> Version control & collaboration</li>
                 <li>• <strong>Mermaid:</strong> Architecture diagrams</li>
                 <li>• <strong>Plane:</strong> Project management</li>
               </ul>
-              <div className="text-xs bg-amber-100 p-2 rounded border border-amber-300">
+              <div className="text-sm bg-amber-100 p-2 rounded border border-amber-300">
                 <strong>Focus:</strong> Product Requirements Documentation AI-assisted
               </div>
             </div>
@@ -352,16 +445,16 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
               <h4 className="font-medium text-purple-900 mb-3 flex items-center gap-2">
                 ⚡ AI-First Development
-                <span className="text-xs bg-purple-200 text-purple-800 px-2 py-1 rounded">6M</span>
+                <span className="text-xs bg-purple-200 text-purple-800 px-2 py-1 rounded">4M</span>
               </h4>
-              <ul className="text-xs text-purple-800 space-y-1 mb-3">
+              <ul className="text-sm text-purple-800 space-y-1 mb-3">
                 <li>• <strong>Cursor IDE:</strong> AI pair programming</li>
                 <li>• <strong>Task Master AI:</strong> Automated task management</li>
                 <li>• <strong>MCP Protocol:</strong> AI tool integration</li>
                 <li>• <strong>GitHub Copilot:</strong> Code generation</li>
                 <li>• <strong>Plane:</strong> Development workflows</li>
               </ul>
-              <div className="text-xs bg-purple-100 p-2 rounded border border-purple-300">
+              <div className="text-sm bg-purple-100 p-2 rounded border border-purple-300">
                 <strong>Focus:</strong> AI-accelerated development 3-5x faster
               </div>
             </div>
@@ -369,17 +462,17 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             {/* Analytics & BI */}
             <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
               <h4 className="font-medium text-blue-900 mb-3 flex items-center gap-2">
-                ⚡ Analytics & BI
-                <span className="text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">4M</span>
+                ⚡ Analytics & BI Platform
+                <span className="text-xs bg-blue-200 text-blue-800 px-2 py-1 rounded">3M</span>
               </h4>
-              <ul className="text-xs text-blue-800 space-y-1 mb-3">
+              <ul className="text-sm text-blue-800 space-y-1 mb-3">
                 <li>• <strong>Apache Superset:</strong> Dashboard creation</li>
                 <li>• <strong>MariaDB:</strong> Data warehouse setup</li>
                 <li>• <strong>Redis:</strong> Cache optimization</li>
                 <li>• <strong>GraphQL:</strong> API federation</li>
                 <li>• <strong>DragonflyDB:</strong> Ultra-fast cache</li>
               </ul>
-              <div className="text-xs bg-blue-100 p-2 rounded border border-blue-300">
+              <div className="text-sm bg-blue-100 p-2 rounded border border-blue-300">
                 <strong>Focus:</strong> Real-time analytics & business intelligence
               </div>
             </div>
@@ -387,17 +480,17 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             {/* Risk Management */}
             <div className="bg-green-50 p-4 rounded-lg border border-green-200">
               <h4 className="font-medium text-green-900 mb-3 flex items-center gap-2">
-                ⚡ Risk Management
-                <span className="text-xs bg-green-200 text-green-800 px-2 py-1 rounded">5M</span>
+                ⚡ Risk Management Platform
+                <span className="text-xs bg-green-200 text-green-800 px-2 py-1 rounded">3.5M</span>
               </h4>
-              <ul className="text-xs text-green-800 space-y-1 mb-3">
+              <ul className="text-sm text-green-800 space-y-1 mb-3">
                 <li>• <strong>Ballerine Platform:</strong> Workflow automation</li>
                 <li>• <strong>Workflow Engine:</strong> Business process</li>
                 <li>• <strong>KYC APIs:</strong> Identity verification</li>
                 <li>• <strong>Compliance:</strong> CNBV/UIF automation</li>
                 <li>• <strong>Metamap:</strong> Integration & enhancement</li>
               </ul>
-              <div className="text-xs bg-green-100 p-2 rounded border border-green-300">
+              <div className="text-sm bg-green-100 p-2 rounded border border-green-300">
                 <strong>Focus:</strong> 85% automation, 4h onboarding, 95% accuracy
               </div>
             </div>
@@ -405,135 +498,151 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             {/* DevSecOps */}
             <div className="bg-red-50 p-4 rounded-lg border border-red-200">
               <h4 className="font-medium text-red-900 mb-3 flex items-center gap-2">
-                ⚡ DevSecOps
-                <span className="text-xs bg-red-200 text-red-800 px-2 py-1 rounded">8M</span>
+                ⚡ DevSecOps Infrastructure
+                <span className="text-xs bg-red-200 text-red-800 px-2 py-1 rounded">4M</span>
               </h4>
-              <ul className="text-xs text-red-800 space-y-1 mb-3">
+              <ul className="text-sm text-red-800 space-y-1 mb-3">
                 <li>• <strong>Kubernetes:</strong> Container orchestration</li>
                 <li>• <strong>Ory Stack:</strong> Identity & access</li>
                 <li>• <strong>Pulumi IaC:</strong> Infrastructure as code</li>
                 <li>• <strong>GitOps:</strong> Automated deployments</li>
                 <li>• <strong>Zero Trust:</strong> Security architecture</li>
               </ul>
-              <div className="text-xs bg-red-100 p-2 rounded border border-red-300">
+              <div className="text-sm bg-red-100 p-2 rounded border border-red-300">
                 <strong>Focus:</strong> Security foundation & automated CI/CD
               </div>
             </div>
           </div>
           
-          <div className="mt-4 text-xs text-gray-600 text-center bg-gray-50 p-3 rounded-lg">
-            <strong>Optimización temporal:</strong> 5 streams especializados con equipos dedicados ejecutándose en paralelo para máxima eficiencia
+          <div className="mt-4 text-sm text-gray-600 text-center bg-gray-50 p-3 rounded-lg">
+            <strong>Optimización temporal:</strong> 5 fases especializadas con equipos dedicados ejecutándose en paralelo para máxima eficiencia
           </div>
         </div>
-        </div>
 
-        {/* Nuevo Stack Tecnológico */}
-        <div className="bg-white rounded-xl p-6 border border-indigo-200 mb-6">
-          <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
-            <Zap className="h-5 w-5" />
-            Nuevo Stack Tecnológico AI-First
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
-              <h4 className="font-medium text-purple-900 mb-3">AI Development</h4>
-              <div className="flex flex-wrap gap-1">
-                {["Cursor IDE", "Task Master AI", "MCP Protocol", "GitHub Copilot", "Perplexity"].map((tech, idx) => (
-                  <Badge key={idx} variant="outline" className="text-xs bg-purple-100">
-                    {tech}
-                  </Badge>
-                ))}
-              </div>
+        {/* Stack Detallado por Categorías */}
+        <div className="bg-gradient-to-r from-gray-50 to-blue-50 rounded-xl p-6 border border-indigo-200 mb-6">
+          <div className="flex items-center gap-3 mb-6">
+            <div className="bg-indigo-500 rounded-xl p-3">
+              <GitBranch className="h-6 w-6 text-white" />
             </div>
-            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
-              <h4 className="font-medium text-blue-900 mb-3">Infrastructure</h4>
-              <div className="flex flex-wrap gap-1">
-                {["Kubernetes", "Ory Stack", "Pulumi IaC", "GitOps", "Prometheus"].map((tech, idx) => (
-                  <Badge key={idx} variant="outline" className="text-xs bg-blue-100">
-                    {tech}
+            <h3 className="text-2xl font-bold text-gray-900">Stack Detallado por Categorías - {maxivaleData.proposedStack.detailedStack.totalTechnologies} Tecnologías</h3>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {Object.entries(maxivaleData.proposedStack.detailedStack).filter(([key]) => 
+              key !== 'totalTechnologies' && key !== 'categories'
+            ).map(([categoryKey, category]: [string, any], index) => (
+              <motion.div
+                key={categoryKey}
+                className="bg-white rounded-xl p-6 border"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.8 + index * 0.1 }}
+              >
+                <div className="flex items-center justify-between mb-4">
+                  <h4 className="font-semibold text-gray-900 text-lg">
+                    {categoryKey.replace(/([A-Z])/g, ' $1').replace(/^./, str => str.toUpperCase())}
+                  </h4>
+                  <Badge variant="outline" className="text-xs">
+                    {category.count} tech
                   </Badge>
-                ))}
-              </div>
-            </div>
-            <div className="bg-green-50 p-4 rounded-lg border border-green-200">
-              <h4 className="font-medium text-green-900 mb-3">Data & Analytics</h4>
-              <div className="flex flex-wrap gap-1">
-                {["Apache Superset", "MariaDB", "Redis", "Ballerine", "GraphQL"].map((tech, idx) => (
-                  <Badge key={idx} variant="outline" className="text-xs bg-green-100">
-                    {tech}
-                  </Badge>
-                ))}
-              </div>
-            </div>
+                </div>
+                
+                <div className="space-y-2">
+                  {Object.entries(category.technologies || {}).slice(0, 4).map(([techKey, techValue]) => (
+                    <div key={techKey} className="text-sm text-gray-600 bg-gray-50 p-2 rounded">
+                      <strong className="text-gray-800">{techKey}:</strong> {String(techValue).slice(0, 60)}{String(techValue).length > 60 ? '...' : ''}
+                    </div>
+                  ))}
+                  {Object.keys(category.technologies || {}).length > 4 && (
+                    <div className="text-sm text-gray-500 italic">
+                      +{Object.keys(category.technologies || {}).length - 4} más tecnologías
+                    </div>
+                  )}
+                </div>
+              </motion.div>
+            ))}
           </div>
         </div>
 
         {/* AI-First Workflow */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <div className="bg-white rounded-xl p-6 border border-indigo-200">
-            <h3 className="font-semibold text-indigo-700 mb-4 flex items-center gap-2">
-              <Rocket className="h-5 w-5" />
-              Forma de Trabajar AI-First
-            </h3>
-            <div className="space-y-4">
-              <div className="flex items-start gap-3">
+        <div className="bg-white rounded-xl p-6 border border-indigo-200 mb-6">
+          <h3 className="font-semibold text-indigo-700 mb-6 flex items-center gap-2">
+            <Rocket className="h-5 w-5" />
+            Forma de Trabajar AI-First
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Punto 1 - PRD AI-Assisted */}
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-3 mb-2">
                 <div className="bg-indigo-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">1</div>
-                <div className="flex-1">
-                  <div className="font-medium text-gray-900 mb-1">PRD AI-Assisted</div>
-                  <div className="text-sm text-gray-600 mb-2">Business Users + PO colaborativo con herramientas IA</div>
-                  <div className="flex flex-wrap gap-1">
-                    {["PRD", "Diagramming", "stateDiagram", "flowchart", "journey", "flowchart"].map((item, idx) => (
-                      <Badge key={idx} variant="outline" className="text-xs bg-amber-50 border-amber-200 text-amber-700">
+                <div className="font-medium text-gray-900">PRD AI-Assisted</div>
+              </div>
+              <div className="text-sm text-gray-600 mb-2">Business Users + PO colaborativo con herramientas IA</div>
+              <div className="flex flex-wrap gap-1">
+                {["PRD", "Diagramming", "stateDiagram", "flowchart", "journey"].map((item, idx) => (
+                                        <Badge key={idx} variant="outline" className="text-sm bg-amber-50 border-amber-200 text-amber-700">
                         {item}
                       </Badge>
-                    ))}
-                  </div>
-                </div>
+                ))}
               </div>
-              
-              <div className="flex items-start gap-3">
+            </div>
+
+            {/* Punto 2 - Diseño con Tempo / Cursor AI */}
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-3 mb-2">
                 <div className="bg-indigo-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">2</div>
-                <div className="flex-1">
-                  <div className="font-medium text-gray-900 mb-1">Development AI-Accelerated</div>
-                  <div className="text-sm text-gray-600 mb-2">Cursor IDE + Task Master AI + MCP integrations</div>
-                  <div className="flex flex-wrap gap-1">
-                    {["Cursor IDE", "Task Master AI", "MCP Protocol", "Plane", "GitHub"].map((item, idx) => (
-                      <Badge key={idx} variant="outline" className="text-xs bg-purple-50 border-purple-200 text-purple-700">
-                        {item}
-                      </Badge>
-                    ))}
-                  </div>
-                </div>
+                <div className="font-medium text-gray-900">Diseño con Tempo / Cursor AI</div>
               </div>
-              
-              <div className="flex items-start gap-3">
+              <div className="text-sm text-gray-600 mb-2">Diseñadores y developers colaboran en código con AI</div>
+              <div className="flex flex-wrap gap-1">
+                {["Tempo", "Cursor AI", "React Builder", "AI Design", "Collaboration"].map((item, idx) => (
+                  <Badge key={idx} variant="outline" className="text-sm bg-blue-50 border-blue-200 text-blue-700">
+                    {item}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+            
+            {/* Punto 3 - Development AI-Accelerated */}
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-3 mb-2">
                 <div className="bg-indigo-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">3</div>
-                <div className="flex-1">
-                  <div className="font-medium text-gray-900 mb-1">Continuous Deployment</div>
-                  <div className="text-sm text-gray-600 mb-2">Pipeline completo GitOps + Kubernetes + Monitoreo</div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                    <div className="bg-blue-50 p-2 rounded border border-blue-200">
-                      <div className="font-medium text-blue-700">🔄 CI Pipeline</div>
-                      <div className="text-blue-600">GitHub Actions + testing automatizado + security scanning</div>
-                    </div>
-                    <div className="bg-green-50 p-2 rounded border border-green-200">
-                      <div className="font-medium text-green-700">🚀 Deployment</div>
-                      <div className="text-green-600">FluxCD deploy automático a Kubernetes</div>
-                    </div>
-                    <div className="bg-purple-50 p-2 rounded border border-purple-200">
-                      <div className="font-medium text-purple-700">📦 Infrastructure</div>
-                      <div className="text-purple-600">Pulumi provisioning/update recursos GCP</div>
-                    </div>
-                    <div className="bg-cyan-50 p-2 rounded border border-cyan-200">
-                      <div className="font-medium text-cyan-700">📊 Monitoring</div>
-                      <div className="text-cyan-600">Prometheus + Grafana monitoreo continuo</div>
-                    </div>
-                  </div>
+                <div className="font-medium text-gray-900">Development AI-Accelerated</div>
+              </div>
+              <div className="text-sm text-gray-600 mb-2">Cursor IDE + Task Master AI + MCP integrations</div>
+              <div className="flex flex-wrap gap-1">
+                {["Cursor IDE", "Task Master AI", "MCP Protocol", "Plane", "GitHub"].map((item, idx) => (
+                  <Badge key={idx} variant="outline" className="text-sm bg-purple-50 border-purple-200 text-purple-700">
+                    {item}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+            
+            {/* Punto 4 - Continuous Deployment */}
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-3 mb-2">
+                <div className="bg-indigo-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">4</div>
+                <div className="font-medium text-gray-900">Continuous Deployment</div>
+              </div>
+              <div className="text-sm text-gray-600 mb-2">Pipeline completo GitOps + Kubernetes + Monitoreo</div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 text-xs">
+                <div className="bg-blue-50 p-1 rounded border border-blue-200">
+                  <div className="font-medium text-blue-700">🔄 CI Pipeline</div>
+                </div>
+                <div className="bg-green-50 p-1 rounded border border-green-200">
+                  <div className="font-medium text-green-700">🚀 Deployment</div>
+                </div>
+                <div className="bg-purple-50 p-1 rounded border border-purple-200">
+                  <div className="font-medium text-purple-700">📦 Infrastructure</div>
+                </div>
+                <div className="bg-cyan-50 p-1 rounded border border-cyan-200">
+                  <div className="font-medium text-cyan-700">📊 Monitoring</div>
                 </div>
               </div>
             </div>
           </div>
-
-
         </div>
 
 
@@ -579,7 +688,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
         </div>
       </motion.div>
 
-      {/* Parallel Streams */}
+      {/* Parallel Phases */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {parallelStreams.map((stream, index) => (
           <motion.div
@@ -613,7 +722,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
                     <div className="text-sm font-medium text-gray-700 mb-2">Tecnologías Clave:</div>
                     <div className="flex flex-wrap gap-1">
                       {stream.tools.map((tool, idx) => (
-                        <Badge key={idx} variant="outline" className="text-xs">
+                        <Badge key={idx} variant="outline" className="text-sm">
                           {tool}
                         </Badge>
                       ))}
@@ -713,7 +822,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           <div className="bg-white rounded-xl p-6 border">
             <h3 className="font-semibold text-red-700 mb-4">⚠️ Desafíos de Coordinación</h3>
             <ul className="space-y-2 text-sm text-gray-600">
-              <li>• Sincronización entre 4 streams concurrentes</li>
+              <li>• Sincronización entre 5 fases concurrentes</li>
               <li>• Dependencias cruzadas entre tecnologías</li>
               <li>• Resource management across teams</li>
               <li>• Integration testing complexity</li>
@@ -724,7 +833,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
 
         {/* Stream Dependencies */}
         <div className="mt-6 bg-blue-50 rounded-xl p-6 border border-blue-200">
-          <h3 className="font-semibold text-blue-700 mb-4">🔗 Dependencias Críticas entre Streams</h3>
+          <h3 className="font-semibold text-blue-700 mb-4">🔗 Dependencias Críticas entre Fases</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
             <div>
               <span className="font-medium text-blue-600">DevSecOps → AI-First:</span>
@@ -784,33 +893,11 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           <div className="bg-white rounded-xl p-6 border border-amber-200">
             <h3 className="font-semibold text-amber-700 mb-4">🔄 Diseño Basado en PRD</h3>
             <ul className="space-y-2 text-sm text-gray-600">
-              <li>• <strong>Tempo:</strong> Time tracking & planning</li>
+              <li>• <strong>Tempo (@https://www.tempo.new/):</strong> Diseñadores y developers colaboran en código</li>
               <li>• <strong>Cursor:</strong> AI-assisted development</li>
               <li>• PRD como input para diseño</li>
               <li>• Iteración continua basada en feedback</li>
             </ul>
-          </div>
-        </div>
-
-        <div className="mt-6 bg-amber-100 rounded-xl p-6 border border-amber-200">
-          <h3 className="font-semibold text-amber-700 mb-4">🚀 Proceso AI-First PRD (2 meses)</h3>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
-            <div>
-              <span className="font-medium text-amber-600">Semana 1-2:</span>
-              <span className="text-gray-600 ml-1">Requirements gathering con Perplexity research</span>
-            </div>
-            <div>
-              <span className="font-medium text-amber-600">Semana 3-4:</span>
-              <span className="text-gray-600 ml-1">AI-assisted documentation con Cursor</span>
-            </div>
-            <div>
-              <span className="font-medium text-amber-600">Semana 5-6:</span>
-              <span className="text-gray-600 ml-1">Architecture diagrams con Mermaid</span>
-            </div>
-            <div>
-              <span className="font-medium text-amber-600">Semana 7-8:</span>
-              <span className="text-gray-600 ml-1">Project setup en Plane + handoff</span>
-            </div>
           </div>
         </div>
       </motion.div>
@@ -821,24 +908,23 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
         {...fadeInUp}
         transition={{ delay: 1.4 }}
       >
-        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Kickoff Team Completo + Roadmap Paralelo: Transformación AI-First Integral</h3>
+        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Kickoff Meeting 1hr + 5 Fases Paralelas: Transformación AI-First en 4 Meses</h3>
         <p className="text-blue-700 max-w-4xl mx-auto">
-          El <span className="font-semibold text-indigo-600">Kickoff Team MaxiVale (45+ personas)</span> presenta la 
-          <span className="font-semibold"> estructura organizacional completa</span> para implementar el roadmap de 
-          <span className="font-semibold">5 streams paralelos</span> en <span className="font-semibold">6-8 meses</span>: 
-          <span className="font-semibold text-amber-600"> AI First PRD Creation</span> (2M),
-          <span className="font-semibold text-purple-600"> AI-First Tools</span> (6M), 
-          <span className="font-semibold text-blue-600"> Apache Superset</span> (4M), 
-          <span className="font-semibold text-green-600"> Ballerine Platform</span> (5M) y 
-          <span className="font-semibold text-red-600"> DevSecOps</span> (8M). 
-          Incluye <span className="font-semibold text-purple-600">7 C-Level roles</span>, 
-          <span className="font-semibold text-green-600">12 jefaturas funcionales</span>, 
-          <span className="font-semibold text-orange-600">25+ especialistas</span> y 
-          <span className="font-semibold text-red-600">5 contrataciones críticas</span>. 
-          El <span className="font-semibold text-indigo-600">plan de capacitación AI-First de 10 días</span> 
-          asegura <span className="font-semibold">90%+ tool proficiency</span> y 
-          <span className="font-semibold text-green-600">100% team engagement</span> para una 
-          <span className="font-semibold"> transformación AI-First líder</span> en fintech mexicano.
+          El <span className="font-semibold text-indigo-600">Kickoff Meeting de 1 hora</span> presenta al equipo MaxiVale la 
+          <span className="font-semibold"> nueva forma de trabajar</span> basada en 
+          <span className="font-semibold">5 fases paralelas</span> en <span className="font-semibold">máximo 4 meses</span>: 
+          <span className="font-semibold text-amber-600"> AI First PRD Creation</span> (1.5M),
+          <span className="font-semibold text-purple-600"> AI-First Development con Tempo</span> (4M), 
+          <span className="font-semibold text-blue-600"> Analytics & BI Platform</span> (3M), 
+          <span className="font-semibold text-green-600"> Risk Management Platform</span> (3.5M) y 
+          <span className="font-semibold text-red-600"> DevSecOps Infrastructure</span> (4M). 
+          Incluye           <span className="font-semibold text-purple-600">7 C-Level roles</span>, 
+          <span className="font-semibold text-green-600">12 jefaturas funcionales</span> y 
+          <span className="font-semibold text-orange-600">25+ especialistas</span>. 
+          El <span className="font-semibold text-indigo-600">organigrama propuesto</span> y 
+          <span className="font-semibold text-green-600">plan de capacitación de 5 fases en paralelo</span> 
+          aseguran <span className="font-semibold">transformación AI-First líder</span> en fintech mexicano con 
+          <span className="font-semibold text-purple-600">Tempo (@https://www.tempo.new/)</span> para colaboración diseñadores-developers.
         </p>
       </motion.div>
     </div>
