@@ -129,7 +129,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           <div className="bg-green-500 rounded-xl p-3">
             <CheckCircle className="h-6 w-6 text-white" />
           </div>
-          <h2 className="text-2xl font-bold text-gray-900">Kickoff Meeting - 1 Hora de Presentación</h2>
+          <h2 className="text-2xl font-bold text-gray-900">Kickoff Meeting - Reunión de Alineación (1 Hora)</h2>
         </div>
         
         <div className="bg-gradient-to-r from-blue-100 to-indigo-100 rounded-xl p-6 border border-blue-200 mb-6">
@@ -139,43 +139,83 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
           </div>
           <p className="text-blue-800 text-lg">
             Presentar a todo el equipo de Maxivale la nueva forma de trabajar basada en 
-            <span className="font-semibold"> 5 fases en paralelo</span> y mostrar el 
-            <span className="font-semibold"> organigrama propuesto</span> para la transformación AI-First.
+            <span className="font-semibold"> 5 fases en paralelo</span> con agenda optimizada de 
+            <span className="font-semibold"> 1 hora</span> para la transformación AI-First.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-white rounded-xl p-6 border border-green-200">
-            <div className="bg-amber-50 p-4 rounded-lg border border-amber-200 mb-4">
-              <div className="font-medium text-amber-900 flex items-center gap-2 mb-3">
-                <span className="bg-amber-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">1</span>
-                Presentación 5 Fases Paralelas (30 min)
-              </div>
-              <ul className="text-sm text-amber-800 space-y-1">
-                <li>• <strong>AI First PRD Creation:</strong> Nueva metodología de documentación</li>
-                <li>• <strong>AI-First Development:</strong> Herramientas integradas (Cursor, Task Master AI, MCP)</li>
-                <li>• <strong>Analytics & BI Platform:</strong> Apache Superset para insights en tiempo real</li>
-                <li>• <strong>Risk Management Platform:</strong> Ballerine para automatización KYC/AML</li>
-                <li>• <strong>DevSecOps Infrastructure:</strong> Kubernetes, Ory Stack, GitOps</li>
-              </ul>
+        {/* Agenda del Día - 1 Hora */}
+        <div className="bg-white rounded-xl p-6 border border-green-200">
+          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-4 rounded-lg border border-blue-200 mb-4">
+            <div className="font-medium text-blue-900 flex items-center gap-2 mb-4">
+              <span className="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">📋</span>
+              Agenda del Kickoff Meeting - 1 Hora Total
             </div>
-          </div>
-          
-          <div className="bg-white rounded-xl p-6 border border-green-200">
-                          <div className="bg-blue-50 p-4 rounded-lg border border-blue-200 mb-4">
-                <div className="font-medium text-blue-900 flex items-center gap-2 mb-3">
-                  <span className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold">2</span>
-                  Organigrama Propuesto (30 min)
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-blue-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-blue-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">1</span>
+                    <span className="text-sm font-medium text-blue-900">Introducción & Contexto</span>
+                  </div>
+                  <span className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded font-medium">5 min</span>
                 </div>
-                <ul className="text-sm text-blue-800 space-y-1">
-                  <li>• <strong>Nivel 1 - Dirección Estratégica:</strong> CEO/CFO (Teodoro), COS (Ernesto), CRCO (Heraclio y Kimberly)</li>
-                  <li>• <strong>Nivel 2 - C-Level Ejecutivo:</strong> CTO/CPO (Andrés), COO (Sergio), CISO (Guiber)</li>
-                  <li>• <strong>Nivel 3 - Jefaturas Funcionales:</strong> Desarrollo & Arquitectura (Antonio), Datos e IA, Producto & UX (Salvador), DevSecOps (Guiber)</li>
-                  <li>• <strong>Operaciones & Riesgo:</strong> Originación & Crédito (Cecilia), Cobranza Inteligente (Francisco), Customer Success (Marcela)</li>
-                  <li>• <strong>Finanzas & Crecimiento:</strong> Finanzas & Administración (Carolina), RRHH, Growth Marketing</li>
-                  <li>• <strong>Jurídica & Compliance:</strong> RegTech & Compliance, Legal & Data Governance, Risk Management</li>
-                </ul>
+                
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-amber-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-amber-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">2</span>
+                    <span className="text-sm font-medium text-amber-900">5 Fases Paralelas Overview</span>
+                  </div>
+                  <span className="text-xs bg-amber-100 text-amber-800 px-2 py-1 rounded font-medium">20 min</span>
+                </div>
+                
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-purple-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-purple-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">3</span>
+                    <span className="text-sm font-medium text-purple-900">Organigrama & Roles</span>
+                  </div>
+                  <span className="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded font-medium">15 min</span>
+                </div>
               </div>
+              
+              <div className="space-y-3">
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-green-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-green-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">4</span>
+                    <span className="text-sm font-medium text-green-900">Stack Tecnológico</span>
+                  </div>
+                  <span className="text-xs bg-green-100 text-green-800 px-2 py-1 rounded font-medium">10 min</span>
+                </div>
+                
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-red-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">5</span>
+                    <span className="text-sm font-medium text-red-900">Timeline & Métricas</span>
+                  </div>
+                  <span className="text-xs bg-red-100 text-red-800 px-2 py-1 rounded font-medium">5 min</span>
+                </div>
+                
+                <div className="flex items-center justify-between bg-white p-3 rounded border border-gray-100">
+                  <div className="flex items-center gap-2">
+                    <span className="bg-gray-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">6</span>
+                    <span className="text-sm font-medium text-gray-900">Q&A y Siguientes Pasos</span>
+                  </div>
+                  <span className="text-xs bg-gray-100 text-gray-800 px-2 py-1 rounded font-medium">5 min</span>
+                </div>
+              </div>
+            </div>
+            
+            <div className="mt-4 text-center">
+              <div className="inline-flex items-center gap-2 bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-medium">
+                <Clock className="h-4 w-4" />
+                <span>Total: 60 minutos</span>
+              </div>
+            </div>
+            
+            <div className="mt-3 text-xs text-blue-700 bg-blue-50 p-2 rounded border border-blue-200 text-center">
+              <strong>💡 Formato optimizado:</strong> Presentación enfocada en alineación estratégica y inicio inmediato de las 5 fases paralelas
+            </div>
           </div>
         </div>
         
@@ -908,23 +948,21 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
         {...fadeInUp}
         transition={{ delay: 1.4 }}
       >
-        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Kickoff Meeting 1hr + 5 Fases Paralelas: Transformación AI-First en 4 Meses</h3>
+        <h3 className="text-lg font-semibold text-blue-800 mb-2">🚀 Agenda Optimizada 1 Hora: Transformación AI-First en 5 Fases Paralelas</h3>
         <p className="text-blue-700 max-w-4xl mx-auto">
-          El <span className="font-semibold text-indigo-600">Kickoff Meeting de 1 hora</span> presenta al equipo MaxiVale la 
-          <span className="font-semibold"> nueva forma de trabajar</span> basada en 
-          <span className="font-semibold">5 fases paralelas</span> en <span className="font-semibold">máximo 4 meses</span>: 
-          <span className="font-semibold text-amber-600"> AI First PRD Creation</span> (1.5M),
-          <span className="font-semibold text-purple-600"> AI-First Development con Tempo</span> (4M), 
-          <span className="font-semibold text-blue-600"> Analytics & BI Platform</span> (3M), 
-          <span className="font-semibold text-green-600"> Risk Management Platform</span> (3.5M) y 
-          <span className="font-semibold text-red-600"> DevSecOps Infrastructure</span> (4M). 
-          Incluye           <span className="font-semibold text-purple-600">7 C-Level roles</span>, 
+          <span className="font-semibold text-indigo-600">Reunión de alineación de 1 hora</span> con agenda optimizada para presentar al equipo MaxiVale la 
+          <span className="font-semibold">estrategia de transformación</span> basada en 
+          <span className="font-semibold">5 fases paralelas</span> ejecutándose en <span className="font-semibold">máximo 4 meses</span>. 
+          Cobertura completa: <span className="font-semibold text-amber-600">5 Fases Overview</span> (20 min), 
+          <span className="font-semibold text-purple-600">Organigrama & Roles</span> (15 min), 
+          <span className="font-semibold text-green-600">Stack Tecnológico</span> (10 min), 
+          <span className="font-semibold text-red-600">Timeline & Métricas</span> (5 min) y 
+          <span className="font-semibold text-gray-600">Q&A</span> (5 min). 
+          La agenda incluye <span className="font-semibold text-purple-600">7 C-Level roles</span>, 
           <span className="font-semibold text-green-600">12 jefaturas funcionales</span> y 
-          <span className="font-semibold text-orange-600">25+ especialistas</span>. 
-          El <span className="font-semibold text-indigo-600">organigrama propuesto</span> y 
-          <span className="font-semibold text-green-600">plan de capacitación de 5 fases en paralelo</span> 
-          aseguran <span className="font-semibold">transformación AI-First líder</span> en fintech mexicano con 
-          <span className="font-semibold text-purple-600">Tempo (@https://www.tempo.new/)</span> para colaboración diseñadores-developers.
+          <span className="font-semibold text-orange-600">25+ especialistas</span> con 
+          <span className="font-semibold text-green-600">plan de capacitación especializado</span> para 
+          <span className="font-semibold">transformación AI-First líder</span> en fintech mexicano.
         </p>
       </motion.div>
     </div>
