@@ -300,11 +300,13 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
                   <li>• <strong>Desarrollo & Arquitectura:</strong> <span className="bg-blue-200 px-2 py-1 rounded font-semibold text-green-900">Antonio Zamudio</span> - <span className="text-blue-700 font-medium">Líder Técnico Principal</span></li>
                   <li>&nbsp;&nbsp;- Tech Lead: <span className="font-semibold">Carlos Rios</span></li>
                   <li>&nbsp;&nbsp;- Engineers: <span className="font-semibold">Carlos Rios</span>, <span className="font-semibold">Alfredo Beltran</span>, <span className="font-semibold">Francisco Armenta</span></li>
-                  <li>• <strong>Datos e IA (Core AI Hub):</strong> Pendiente</li>
+                  <li>• <strong>Datos e IA (Core AI Hub):</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-green-900">Alejandra/Kenia</span></li>
                   <li>&nbsp;&nbsp;- Data Science Lead, ML Engineer, Data Engineer</li>
-                  <li>• <strong>Producto & UX:</strong> <span className="bg-purple-200 px-2 py-1 rounded font-semibold text-green-900">Salvador Carrillo</span></li>
-                  <li>&nbsp;&nbsp;- <span className="bg-purple-100 px-2 py-1 rounded font-bold text-purple-800">Product Manager:</span> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-purple-900">Salvador Carrillo</span> <span className="text-purple-700 font-medium">- Estrategia de Producto</span></li>
-                  <li>&nbsp;&nbsp;- UX/UI Designer: <span className="bg-pink-200 px-2 py-1 rounded font-semibold text-pink-900">Edna</span>, Product Analytics Specialist</li>
+                  <li>• <strong>Producto & UX</strong></li>
+                  <li>&nbsp;&nbsp;- <span className="bg-purple-100 px-2 py-1 rounded font-bold text-purple-800">Producto Manager:</span> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-purple-900">Salvador Carrillo</span> <span className="text-purple-700 font-medium">- Estrategia de Producto</span></li>
+                  <li>&nbsp;&nbsp;- <span className="bg-blue-100 px-2 py-1 rounded font-bold text-blue-800">Product Analytics Specialist:</span> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-blue-900">Uriel</span></li>
+                  <li>&nbsp;&nbsp;- <span className="bg-pink-100 px-2 py-1 rounded font-bold text-pink-800">UX/UI Designer:</span> <span className="bg-pink-200 px-2 py-1 rounded font-semibold text-pink-900">Edna</span></li>
+                  <li>&nbsp;&nbsp;- <span className="bg-green-100 px-2 py-1 rounded font-bold text-green-800">PMO:</span> <span className="bg-yellow-200 px-2 py-1 rounded font-semibold text-green-900">Miguel Hull</span></li>
                   <li>• <strong>DevSecOps:</strong> <span className="bg-red-200 px-2 py-1 rounded font-semibold text-green-900">Guiber Acosta</span></li>
                   <li>&nbsp;&nbsp;- DevOps Sr., CloudOps, Security Engineer</li>
                 </ul>
@@ -374,7 +376,7 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
             <Users className="h-6 w-6" />
             Nuevos Integrantes Clave - Apoyo al Equipo
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-4">
             {/* Andrés - CTO/CPO */}
             <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
               <div className="bg-blue-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
@@ -415,6 +417,36 @@ export const Slide42ImplementationRoadmap: React.FC = () => {
               </div>
               <div className="text-sm font-medium text-pink-700 mb-2">UX/UI Designer</div>
               <div className="text-xs text-gray-600">Diseño & Experiencia</div>
+              <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Nuevo Apoyo al Equipo
+              </div>
+            </div>
+
+            {/* Uriel - Product Analytics Specialist */}
+            <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
+              <div className="bg-cyan-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                U
+              </div>
+              <div className="bg-yellow-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-cyan-900 text-lg">Uriel</div>
+              </div>
+              <div className="text-sm font-medium text-cyan-700 mb-2">Product Analytics</div>
+              <div className="text-xs text-gray-600">Analytics & Data Insights</div>
+              <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
+                Nuevo Apoyo al Equipo
+              </div>
+            </div>
+
+            {/* Miguel Hull - PMO */}
+            <div className="bg-white p-4 rounded-lg border border-green-200 text-center">
+              <div className="bg-emerald-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                M
+              </div>
+              <div className="bg-yellow-200 px-3 py-2 rounded-lg mb-2">
+                <div className="font-bold text-emerald-900 text-lg">Miguel Hull</div>
+              </div>
+              <div className="text-sm font-medium text-emerald-700 mb-2">PMO</div>
+              <div className="text-xs text-gray-600">Project Management</div>
               <div className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mt-2 font-medium">
                 Nuevo Apoyo al Equipo
               </div>
